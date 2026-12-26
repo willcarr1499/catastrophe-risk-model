@@ -1,0 +1,45 @@
+quarter,month1,month2,announced,fires,source,note
+2016Q1,,,,0,https://www.insurancejournal.com/news/southcentral/2016/04/21/406089.htm,"no release found, so treated as under the $150 million announcement level"
+2016Q2,633,202,835,0,https://www.carriermanagement.com/news/2016/06/16/155503.htm,April from the May 19 2016 article
+2016Q3,253,,,0,https://www.carriermanagement.com/news/2016/08/18/157882.htm,"August: no release found, so treated as under the $150 million announcement level"
+2016Q4,,,,0,,"no release found, so treated as under the $150 million announcement level"
+2017Q1,,,,0,https://www.prnewswire.com/news-releases/allstate-announces-march-and-first-quarter-2017-catastrophe-loss-estimate-300442668.html,"no release found, so treated as under the $150 million announcement level"
+2017Q2,235,403,638,0,https://www.prnewswire.com/news-releases/allstate-announces-may-catastrophe-loss-estimate-300474595.html,
+2017Q3,181,593,774,0,https://www.intelligentinsurer.com/insurance/allstate-cat-losses-estimated-at-593m-in-august-13242,July from reinsurancene.ws
+2017Q4,516,,,452,https://www.intelligentinsurer.com/insurance/allstate-estimates-516m-in-cat-losses-after-californian-wildfires-13942,"November: no release found, so treated as under the $150 million announcement level"
+2018Q1,,,,0,,"no release found, so treated as under the $150 million announcement level"
+2018Q2,,,489,0,https://www.intelligentinsurer.com/insurance/severe-hail-events-drive-allstate-cat-losses-to-417m-in-june-15880,April and May given together
+2018Q3,262,186,448,0,https://insurancejournal.com/news/national/2018/09/21/501997.htm,
+2018Q4,202,685,887,670,https://www.insurancejournal.com/news/west/2018/12/13/512021.htm,
+2019Q1,148,151,299,0,https://www.sec.gov/Archives/edgar/data/899051/000089905119000013/exhibit99newsrelease32119.htm,January by subtraction
+2019Q2,290,473,763,0,https://www.sec.gov/Archives/edgar/data/899051/000089905119000040/exhibit99newsrelease62019.htm,
+2019Q3,235,,,0,https://www.sec.gov/Archives/edgar/data/899051/000089905119000064/exhibit99newsrelease81.htm,"August: no release found, so treated as under the $150 million announcement level"
+2019Q4,237,33,270,0,https://www.sec.gov/Archives/edgar/data/899051/000089905119000084/exhibit99newsrelease12.htm,
+2020Q1,58,,,0,https://seekingalpha.com/news/3543930-allstate-estimates-catastrophe-losses-of-58m-in-january,"February: no release found, so treated as under the $150 million announcement level"
+2020Q2,632,350,982,0,https://www.businesswire.com/news/home/20200618005497/en/Allstate-Announces-May-2020-Catastrophe-Losses,
+2020Q3,-334,985,651,-450,https://www.businesswire.com/news/home/20200917005489/en/Allstate-Announces-August-2020-Catastrophe-Losses,July includes the PG&E repayment
+2020Q4,345,,,0,https://www.businesswire.com/news/home/20201119005749/en/Allstate-Announces-October-2020-Catastrophe-Losses,"November: no release found, so treated as under the $150 million announcement level"
+2021Q1,-55,577,522,0,https://www.businesswire.com/news/home/20210318005527/en/Allstate-Announces-February-2021-Catastrophe-Losses,January is a repayment for the 2018 Woolsey fire
+2021Q2,544,213,757,0,https://www.allstatenewsroom.com/news/allstate-announces-may-2021-catastrophe-losses/ and https://www.businesswire.com/news/home/20210520005619/en/Allstate-Announces-April-2021-Catastrophe-Losses,
+2021Q3,,876,1100,0,https://www.businesswire.com/news/home/20210916005468/en/Allstate-Announces-August-2021-Catastrophe-Losses,quarter to date given as $1.1 billion
+2021Q4,,,,0,,"no release found, so treated as under the $150 million announcement level"
+2022Q1,,,,0,https://www.sec.gov/Archives/edgar/data/899051/000089905122000012/all-20220217.htm,"January stated as below $150 million; February: no release found, so treated as under the $150 million announcement level"
+2022Q2,316,436,752,0,https://www.businesswire.com/news/home/20220616005551/en/Allstate-Announces-May-2022-Catastrophe-Losses-and-Implemented-Auto-Rates,April by subtraction
+2022Q3,223,,,0,https://www.businesswire.com/news/home/20220818005428/en/Allstate-Announces-July-2022-Catastrophe-Losses-and-Implemented-Auto-Rates,the August release gives no storm loss
+2022Q4,,,,0,https://www.sec.gov/Archives/edgar/data/899051/000089905122000085/exhibit991newsrelease121522.htm,both months stated as below $150 million
+2023Q1,307,211,518,0,https://www.businesswire.com/news/home/20230316005461/en,
+2023Q2,799,885,1684,0,https://amp.insurancejournal.com/news/national/2023/06/15/725450.htm,"sum of the two months, reported as nearly $1.7 billion"
+2023Q3,313,551,864,0,https://www.sec.gov/Archives/edgar/data/899051/000089905123000067/exhibit991newsrelease92123.htm,about half of August is the Maui wildfire
+2023Q4,,,,0,https://insuranceinsiderus.com/article/2cqcce7dsm21l2928gbuo/personal-lines/allstates-december-cat-losses-below-150mn-threshold-for-3rd-month-in-a-row,each month stated as below $150 million
+2024Q1,276,,,0,https://www.sec.gov/Archives/edgar/data/899051/000089905124000015/exhibit991newsrelease32124.htm,February stated as below $150 million
+2024Q2,494,1400,1890,0,https://www.reinsurancene.ws/allstates-may-catastrophe-load-takes-ytd-losses-to-2-62bn/,year to date $2.62 billion less the first quarter
+2024Q3,587,272,814,0,https://www.sec.gov/Archives/edgar/data/899051/000089905124000072/exhibit99newsrelease91924.htm and https://www.businesswire.com/news/home/20240815345893/en,"announced quarter to date, after a change to July"
+2024Q4,286,,,0,https://www.sec.gov/Archives/edgar/data/899051/000089905124000085/exhibit99newsrelease112124.htm,"November: no release found, so treated as under the $150 million announcement level"
+2025Q1,1080,92,1172,1070,https://www.reinsurancene.ws/allstate-pegs-catastrophe-losses-for-february-at-92m/,
+2025Q2,594,777,1371,0,https://www.businesswire.com/news/home/20250618185729/en,
+2025Q3,184,213,397,0,https://www.businesswire.com/news/home/20250918679116/en,
+2025Q4,83,46,129,0,https://www.businesswire.com/news/home/20251218179853/en/,October by subtraction
+2026Q1,175,140,315,0,https://www.nasdaq.com/press-release/february-2026-monthly-release-2026-03-19,
+2026Q2,870,289,1159,0,https://www.businesswire.com/news/home/20260618338415/en/May-2026-Monthly-Release,
+2026Q3,682,748,1430,0,https://seekingalpha.com/pr/20654972-august-2026-monthly-release,
+2026Q4,232,-123,109,-163,https://www.sec.gov/Archives/edgar/data/899051/000089905126000168/exhibit99newsrelease121726.htm,November includes a $163 million repayment for the 2025 Eaton fire

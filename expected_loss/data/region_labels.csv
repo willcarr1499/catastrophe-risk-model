@@ -1,0 +1,98 @@
+bond,hazard_group,maturity,region_label,basis
+Torrey Pines Re 2025-1 B,earthquake,06/07/2028,Earthquakes – California,"same bond: issuer, rate and maturity match"
+Torrey Pines Re 2025-1 C,earthquake,06/07/2028,Earthquakes – California,"same bond: issuer, rate and maturity match"
+Ursa Re 2025-1 F,earthquake,02/22/2028,Earthquake – Canada,"same bond: issuer, rate and maturity match"
+Veraison Re 2024-1 A,earthquake,03/08/2027,Earthquakes – U.S.,"same bond: issuer, rate and maturity match"
+Puerto Rico Parametric Re 2024-1 A,multiple,06/07/2027,Multiperil – Puerto Rico,"same bond: issuer, rate and maturity match"
+Finca Re 2025-1 A,multiple,06/07/2028,Multiperil – U.S.,"same bond: issuer, rate and maturity match"
+Herbie Re 2024-2 B,multiple,01/08/2029,Multiperil – U.S.,"same bond: issuer, rate and maturity match"
+Herbie Re 2024-2 C,multiple,01/08/2027,Multiperil – U.S.,"same bond: issuer, rate and maturity match"
+Merna Re II 2025-3 A,multiple,07/07/2028,Multiperil – U.S.,"same bond: issuer, rate and maturity match"
+Merna Re II 2024-1 A,multiple,07/07/2027,Multiperil – U.S.,"same bond: issuer, rate and maturity match"
+Merna Re II 2024-3 A,multiple,07/07/2027,Multiperil – U.S.,"same bond: issuer, rate and maturity match"
+Sanders Re II 2024-3 A,multiple,04/07/2029,Multiperil – U.S.,"same bond: issuer, rate and maturity match"
+Sanders Re II 2024-3 B,multiple,04/07/2029,Multiperil – U.S.,"same bond: issuer, rate and maturity match"
+Sanders Re III 2024-1 A,multiple,04/07/2028,Multiperil – U.S.,"same bond: issuer, rate and maturity match"
+Sanders Re III 2023-1 A,multiple,04/07/2027,Multiperil – U.S.,"same bond: issuer, rate and maturity match"
+Bridge Street Re 2025-1 A,multiple,01/07/2028,Multiperil – U.S. & Canada,"same bond: issuer, rate and maturity match"
+Easton Re 2024-1 A,multiple,01/08/2027,Multiperil – U.S. & Canada,"same bond: issuer, rate and maturity match"
+Galileo Re 2023-1 A,multiple,01/07/2028,Multiperil – U.S. & Canada,"same bond: issuer, rate and maturity match"
+Armor Re II 2024-1 A,wind,05/07/2027,Windstorm – Florida,"same bond: issuer, rate and maturity match"
+First Coast Re IV 2025-1 B,wind,03/10/2028,Windstorm – Florida,"same bond: issuer, rate and maturity match"
+Hestia Re 2025-1 A,wind,03/13/2028,Windstorm – Florida,"same bond: issuer, rate and maturity match"
+Hestia Re 2025-1 B,wind,03/13/2028,Windstorm – Florida,"same bond: issuer, rate and maturity match"
+Integrity Re III 2025-1 A-1,wind,06/06/2027,Windstorm – Florida,"same bond: issuer, rate and maturity match"
+Integrity Re III 2025-1 A-2,wind,06/06/2028,Windstorm – Florida,"same bond: issuer, rate and maturity match"
+Integrity Re III 2025-1 B-1,wind,06/06/2027,Windstorm – Florida,"same bond: issuer, rate and maturity match"
+Integrity Re III 2025-1 B-2,wind,06/06/2028,Windstorm – Florida,"same bond: issuer, rate and maturity match"
+Integrity Re III 2025-1 C,wind,06/06/2028,Windstorm – Florida,"same bond: issuer, rate and maturity match"
+Integrity Re III 2025-1 D,wind,06/06/2027,Windstorm – Florida,"same bond: issuer, rate and maturity match"
+Merna Re II 2024-2 A,multiple,07/07/2027,Windstorm – Florida,"same bond: issuer, rate and maturity match"
+Palm Re 2024-1 A,wind,06/07/2027,Windstorm – Florida,"same bond: issuer, rate and maturity match"
+Purple Re 2025-1 A,wind,06/07/2028,Windstorm – Florida,"same bond: issuer, rate and maturity match"
+Purple Re 2025-1 B,wind,06/07/2028,Windstorm – Florida,"same bond: issuer, rate and maturity match"
+Alamo Re 2024-1 B,wind,06/07/2027,Windstorm – Texas,"same bond: issuer, rate and maturity match"
+Bluebonnet Re 2025-1 B,wind,06/07/2028,Windstorm – Texas,"same bond: issuer, rate and maturity match"
+Bluebonnet Re 2025-1 C,wind,06/07/2028,Windstorm – Texas,"same bond: issuer, rate and maturity match"
+Bluebonnet Re 2025-2 A,multiple,06/07/2027,Windstorm – Texas,"same bond: issuer, rate and maturity match"
+Merna Re II 2025-2 A,wind,07/07/2028,Windstorm – Texas,"same bond: issuer, rate and maturity match"
+3264 Re 2024-1 B,wind,07/08/2027,Windstorm – U.S. Gulf,"same bond: issuer, rate and maturity match"
+Chartwell Re 2025-1 A,wind,06/07/2028,Windstorm – U.S. Multistate,"same bond: issuer, rate and maturity match"
+Chartwell Re 2025-1 B,wind,06/07/2028,Windstorm – U.S. Multistate,"same bond: issuer, rate and maturity match"
+Citrus Re 2025-1 A,wind,06/07/2028,Windstorm – U.S. Multistate,"same bond: issuer, rate and maturity match"
+Gateway Re 2024-1 AA,wind,07/08/2027,Windstorm – U.S. Multistate,"same bond: issuer, rate and maturity match"
+Citrus Re 2024-1 A,wind,06/07/2027,Windstorm – U.S. Regional,"same bond: issuer, rate and maturity match"
+Citrus Re 2024-1 B,wind,06/07/2027,Windstorm – U.S. Regional,"same bond: issuer, rate and maturity match"
+Bayou Re 2023-1 B,wind,05/26/2026,Windstorm – Louisiana,"same bond: issuer, rate and maturity match"
+Metrocat Re 2023-1 A,wind,05/08/2026,Windstorm – New York,"same bond: issuer, rate and maturity match"
+3264 Re 2024-1 A,wind,07/08/2027,Windstorm – U.S. Gulf,weaker: label of another bond from the same issuer
+Alamo Re 2023-1 A,wind,06/07/2026,Windstorm – Texas,weaker: label of another bond from the same issuer
+Alamo Re 2024-1 A,wind,06/07/2027,Windstorm – Texas,weaker: label of another bond from the same issuer
+Alamo Re 2024-1 C,wind,06/07/2026,Windstorm – Texas,weaker: label of another bond from the same issuer
+Armor Re II 2024-2 A,wind,01/07/2028,Windstorm – Florida,weaker: label of another bond from the same issuer
+Bayou Re 2023-1 A,wind,05/26/2026,Windstorm – Louisiana,sponsor: Louisiana Citizens 2025 audit; class names there match 2024 and 2025 only
+Bayou Re 2024-1 A,wind,04/30/2027,Windstorm – Louisiana,sponsor: Louisiana Citizens 2025 audit; class names there match 2024 and 2025 only
+Bayou Re 2024-1 B,wind,04/30/2027,Windstorm – Louisiana,sponsor: Louisiana Citizens 2025 audit; class names there match 2024 and 2025 only
+Bayou Re 2025-1 A,wind,05/08/2028,Windstorm – Louisiana,sponsor: Louisiana Citizens 2025 audit; class names there match 2024 and 2025 only
+Bayou Re 2026-1 A,wind,05/08/2029,Windstorm – Louisiana,sponsor: Louisiana Citizens 2025 audit; class names there match 2024 and 2025 only
+Bluebonnet Re 2025-1 A,wind,06/07/2028,Windstorm – Texas,weaker: label of another bond from the same issuer
+Cape Lookout Re 2024-1 A,wind,04/05/2027,Windstorm – North Carolina,weaker: label of another bond from the same issuer
+Cape Lookout Re 2025-1 A,wind,03/13/2028,Windstorm – North Carolina,weaker: label of another bond from the same issuer
+Cape Lookout Re 2026-1 A,wind,03/21/2029,Windstorm – North Carolina,weaker: label of another bond from the same issuer
+Cape Lookout Re 2026-1 B,wind,03/21/2029,Windstorm – North Carolina,weaker: label of another bond from the same issuer
+Citrus Re 2023-1 A,wind,06/07/2026,Windstorm – U.S. Multistate or Windstorm – U.S. Regional,weaker: issuer has more than one label
+Citrus Re 2023-1 B,wind,06/07/2026,Windstorm – U.S. Multistate or Windstorm – U.S. Regional,weaker: issuer has more than one label
+Citrus Re 2025-1 B,wind,06/07/2028,Windstorm – U.S. Multistate or Windstorm – U.S. Regional,weaker: issuer has more than one label
+Citrus Re 2026-1 A,wind,06/07/2029,Windstorm – U.S. Multistate or Windstorm – U.S. Regional,weaker: issuer has more than one label
+Citrus Re 2026-1 B,wind,06/07/2029,Windstorm – U.S. Multistate or Windstorm – U.S. Regional,weaker: issuer has more than one label
+Everglades Re II 2024-1 A,wind,05/13/2027,Windstorm – Florida,sponsor: Florida Citizens documents
+Everglades Re II 2024-1 B,wind,05/13/2027,Windstorm – Florida,sponsor: Florida Citizens documents
+Everglades Re II 2024-1 C,wind,05/13/2027,Windstorm – Florida,sponsor: Florida Citizens documents
+Everglades Re II 2025-1 A,wind,05/19/2028,Windstorm – Florida,sponsor: Florida Citizens documents
+Everglades Re II 2025-1 B,wind,05/19/2028,Windstorm – Florida,sponsor: Florida Citizens documents
+Everglades Re II 2025-1 C,wind,05/19/2028,Windstorm – Florida,sponsor: Florida Citizens documents
+Everglades Re II 2025-1 D,wind,05/19/2028,Windstorm – Florida,sponsor: Florida Citizens documents
+Gateway Re 2023-3 A,wind,07/08/2026,Windstorm – U.S. Multistate,weaker: label of another bond from the same issuer
+Gateway Re 2025-1 A,wind,07/07/2028,Windstorm – U.S. Multistate,weaker: label of another bond from the same issuer
+Gateway Re 2025-1 AAA,wind,07/07/2028,Windstorm – U.S. Multistate,weaker: label of another bond from the same issuer
+Gateway Re 2025-1 C2,wind,07/07/2027,Windstorm – U.S. Multistate,weaker: label of another bond from the same issuer
+Gateway Re 2025-2 A,wind,07/07/2028,Windstorm – U.S. Multistate,weaker: label of another bond from the same issuer
+Gateway Re 2026-1 AAA-1,wind,07/06/2029,Windstorm – U.S. Multistate,weaker: label of another bond from the same issuer
+Gateway Re 2026-1 AAAA,wind,07/06/2029,Windstorm – U.S. Multistate,weaker: label of another bond from the same issuer
+Hestia Re 2022-1 A,wind,04/22/2029,Windstorm – Florida,weaker: label of another bond from the same issuer
+Hestia Re 2026-1 A,wind,04/16/2029,Windstorm – Florida,weaker: label of another bond from the same issuer
+Hestia Re 2026-1 B,wind,04/16/2029,Windstorm – Florida,weaker: label of another bond from the same issuer
+Hestia Re 2026-1 C,wind,04/16/2027,Windstorm – Florida,weaker: label of another bond from the same issuer
+Hestia Re 2026-1 D,wind,04/16/2029,Windstorm – Florida,weaker: label of another bond from the same issuer
+Integrity Re 2022-1 A,wind,06/06/2030,Windstorm – Florida,weaker: label of another bond from the same issuer
+Integrity Re 2024-1 A,wind,06/06/2026,Windstorm – Florida,weaker: label of another bond from the same issuer
+Integrity Re 2024-1 B,wind,06/06/2026,Windstorm – Florida,weaker: label of another bond from the same issuer
+Integrity Re 2024-1 C,wind,06/06/2026,Windstorm – Florida,weaker: label of another bond from the same issuer
+Integrity Re 2024-1 D,wind,06/06/2026,Windstorm – Florida,weaker: label of another bond from the same issuer
+Integrity Re III 2026-1 D,wind,06/07/2027,Windstorm – Florida,weaker: label of another bond from the same issuer
+Merna Re II 2025-1 A,wind,07/07/2028,Windstorm – Florida or Windstorm – Texas,weaker: issuer has more than one label
+Palm Re 2025-1 A,wind,06/07/2028,Windstorm – Florida,weaker: label of another bond from the same issuer
+Palm Re 2026-1 A,wind,06/07/2029,Windstorm – Florida,weaker: label of another bond from the same issuer
+Purple Re 2023-2 A,wind,06/05/2026,Windstorm – Florida,weaker: label of another bond from the same issuer
+Purple Re 2024-1 A,wind,06/07/2027,Windstorm – Florida,weaker: label of another bond from the same issuer
+Purple Re 2026-1 A,wind,06/07/2029,Windstorm – Florida,weaker: label of another bond from the same issuer

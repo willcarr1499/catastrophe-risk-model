@@ -1,0 +1,14 @@
+test,chosen_profit,equal_profit,chosen_worst,equal_worst,best_profit_if_chosen_again,same_holdings,holds
+as built,0.05781,0.03906,0.48683,0.49867,0.05783,0.99767,True
+every bond's risk 1.66 times lower,0.07722,0.05024,0.40532,0.39647,0.07619,0.90453,True
+every bond's risk 1.5 times higher,0.0334,0.025,0.55615,0.57815,0.03367,0.92579,True
+Florida's risk 1.66 times lower,0.06333,0.04399,0.46229,0.4466,0.06385,0.83759,True
+storm based risk where we have it,0.05982,0.04043,0.4747,0.48885,0.06177,0.8137,True
+insurers more alike,0.05781,0.03906,0.50327,0.58306,0.0604,0.84405,True
+insurers less alike,0.05781,0.03906,0.4524,0.38497,0.05283,0.82809,False
+bonds nearly all or nothing,0.05781,0.03906,0.4942,0.50141,0.05766,0.96713,True
+bonds that lose bit by bit,0.05781,0.03906,0.46132,0.47537,0.05802,0.94666,True
+no earthquakes in national bonds,0.05781,0.03906,0.487,0.5009,0.05793,0.98056,True
+earthquakes three times as costly for national bonds,0.05781,0.03906,0.48638,0.49203,0.05757,0.98095,True
+Northeast storms three times as costly,0.05781,0.03906,0.48338,0.46861,0.0566,0.90699,True
+"yearly total, not largest event",0.05781,0.03906,0.49882,0.52519,0.05851,0.9429,True

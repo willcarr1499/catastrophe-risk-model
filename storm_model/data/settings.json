@@ -1,0 +1,6 @@
+{"premium": 60344, "shares": 255.3, "tax": 0.21, "risk_free": 0.0434, "growth": 0.015,
+ "start": {"hurricane": 1980, "winter": 1980, "wildfire": 2000, "severe": 2008}, "end": 2025,
+ "cap": {"hurricane": 1000000, "wildfire": 300000, "winter": 100000, "severe": 60000},
+ "retention": 1000, "tower": 10500, "placed": 0.95, "uses": 2,
+ "aggregate": [[8500, 1000, 1.0, 0], [4780, 500, 0.3, 50]],
+ "max_share": 0.10, "share_spread": 0.5, "max_tail": 0.95}

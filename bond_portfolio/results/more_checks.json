@@ -1,0 +1,28 @@
+{
+ "worst_5pct": {
+  "chosen": 0.36962460141967324,
+  "equal": 0.31221628682409647,
+  "ten best paying": 0.500607552042764
+ },
+ "chance_of_losing_20pct": {
+  "chosen": 0.095425,
+  "equal": 0.04121,
+  "ten best paying": 0.084695
+ },
+ "ten_best_with_cash": {
+  "invested": 0.7343495390427873,
+  "profit": 0.0462346469781339
+ },
+ "gulf_bond_without_florida": {
+  "chosen": 0.4796993566664465,
+  "equal": 0.4852032646873684,
+  "ten best paying": 0.6173934294474872
+ },
+ "with_weaker_labels": {
+  "bonds": 62,
+  "chosen_profit": 0.05811768737418339,
+  "equal_profit": 0.03871451612903225,
+  "chosen_worst": 0.4888666299656644,
+  "equal_worst": 0.49999008971056935
+ }
+}

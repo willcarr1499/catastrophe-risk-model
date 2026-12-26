@@ -1,0 +1,97 @@
+{
+ "bonds": 52,
+ "limit": 0.49450161636087614,
+ "mixes": {
+  "chosen": {
+   "pay": 0.1066255,
+   "expected_loss": 0.0488185,
+   "profit": 0.057807,
+   "worst_1pct": 0.4868335357476945,
+   "one_in_100": 0.42014091749414884,
+   "chance_of_losing_year": 0.17359,
+   "chance_of_any_loss": 0.30336,
+   "bonds": 14
+  },
+  "equal": {
+   "pay": 0.06718076923076924,
+   "expected_loss": 0.028123076923076924,
+   "profit": 0.03905769230769231,
+   "worst_1pct": 0.49867145950523,
+   "one_in_100": 0.42075530529756655,
+   "chance_of_losing_year": 0.12107,
+   "chance_of_any_loss": 0.321385,
+   "bonds": 52
+  },
+  "ten best paying": {
+   "pay": 0.11711,
+   "expected_loss": 0.054150000000000004,
+   "profit": 0.06296,
+   "worst_1pct": 0.6629452459141925,
+   "one_in_100": 0.6000000000000001,
+   "chance_of_losing_year": 0.13743,
+   "chance_of_any_loss": 0.279185,
+   "bonds": 10
+  }
+ },
+ "trigger_check": 0.051525943554364684,
+ "blame": {
+  "chosen": {
+   "Earthquake": 0.0285,
+   "Florida": 0.3601,
+   "Gulf coast": 0.1892,
+   "Louisiana": 0.1238,
+   "National": 0.0572,
+   "North Carolina": 0.0641,
+   "Northeast": 0.0,
+   "Texas": 0.1772
+  },
+  "equal": {
+   "Earthquake": 0.0033,
+   "Florida": 0.6266,
+   "Gulf coast": 0.037,
+   "Louisiana": 0.0229,
+   "National": 0.2869,
+   "North Carolina": 0.007,
+   "Northeast": 0.0028,
+   "Texas": 0.0136
+  },
+  "ten best paying": {
+   "Earthquake": 0.0,
+   "Florida": 0.5811,
+   "Gulf coast": 0.1452,
+   "Louisiana": 0.0645,
+   "National": 0.1292,
+   "North Carolina": 0.0346,
+   "Northeast": 0.0,
+   "Texas": 0.0455
+  }
+ },
+ "draws": {
+  "more_profit": 1.0,
+  "holds": 0.98,
+  "chosen_profit": [
+   0.04696382176441407,
+   0.057971027821288976,
+   0.06584527446481223
+  ],
+  "equal_profit": [
+   0.033004972490873793,
+   0.03904331385782897,
+   0.04363349658306445
+  ],
+  "extra": [
+   0.012254909104355257,
+   0.019070444400751764,
+   0.024607176615366128
+  ],
+  "chosen_worst": [
+   0.45035353961779034,
+   0.5147865230783992
+  ],
+  "equal_worst": [
+   0.43534361892331624,
+   0.5254503293604543
+  ]
+ },
+ "break_even_risk": 1.384061527746811
+}

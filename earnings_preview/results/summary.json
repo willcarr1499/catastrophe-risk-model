@@ -1,0 +1,22 @@
+{
+ "quarters": 31,
+ "average_miss": {
+  "usual": 337.536280856586,
+  "announced": 215.81443709303224,
+  "preview": 203.98818070458907
+ },
+ "average_miss_per_share": {
+  "usual": 0.96752299735857,
+  "announced": 0.6154139104969787,
+  "preview": 0.580024466318897
+ },
+ "preview_against_usual": {
+  "lower_by": 0.39565554201487296,
+  "odds_of_luck": 0.005799710014499275
+ },
+ "preview_against_announced": {
+  "odds_of_luck": 0.2647867606619669
+ },
+ "inside_80_percent_range": 0.7741935483870968,
+ "within_25_percent": 19
+}

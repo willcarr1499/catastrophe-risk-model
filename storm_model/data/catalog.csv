@@ -1,0 +1,360 @@
+name,family,year,cost,share,florida
+Hurricane Allen (August 1980),hurricane,1980,2236.2,,False
+Hurricane Alicia (August 1983),hurricane,1983,9450.0,,False
+Hurricane Elena (September 1985),hurricane,1985,3788.4,,False
+Hurricane Gloria (September 1985),hurricane,1985,2491.3,,False
+Hurricane Juan (October 1985),hurricane,1985,4340.4,,False
+Tropical Storm Allison (June 1989),hurricane,1989,1485.9,,False
+Hurricane Hugo (September 1989),hurricane,1989,22679.7,,False
+Hurricane Bob (August 1991),hurricane,1991,3471.8,,False
+Hurricane Andrew (August 1992),hurricane,1992,60480.0,,True
+Tropical Storm Alberto (July 1994),hurricane,1994,2126.8,,False
+Hurricane Erin (August 1995),hurricane,1995,1751.0,,True
+Hurricane Opal (October 1995),hurricane,1995,9612.5,,True
+Hurricane Fran (September 1996),hurricane,1996,10014.0,,False
+Tropical Storm Frances (September 1998),hurricane,1998,1351.0,,False
+Hurricane Bonnie (August 1998),hurricane,1998,1891.4,,False
+Hurricane Georges (September 1998),hurricane,1998,11550.1,,False
+Hurricane Floyd (September 1999),hurricane,1999,12203.2,,False
+Tropical Storm Allison (June 2001),hurricane,2001,15084.0,,False
+Hurricane Lili (October 2002),hurricane,2002,1932.9,,False
+Tropical Storm Isidore (September 2002),hurricane,2002,2001.0,,False
+Hurricane Isabel (September 2003),hurricane,2003,9322.9,,False
+Hurricane Charley (August 2004),hurricane,2004,26719.2,,True
+Hurricane Frances (September 2004),hurricane,2004,16268.0,,True
+Hurricane Ivan (September 2004),hurricane,2004,34031.0,,False
+Hurricane Jeanne (September 2004),hurricane,2004,12444.5,,True
+Hurricane Dennis (July 2005),hurricane,2005,4041.9,,True
+Hurricane Katrina (August 2005),hurricane,2005,201297.5,,False
+Hurricane Rita (September 2005),hurricane,2005,29415.2,,False
+Hurricane Wilma (October 2005),hurricane,2005,30020.0,,True
+Hurricane Dolly (July 2008),hurricane,2008,1812.2,,False
+Hurricane Gustav (September 2008),hurricane,2008,8635.7,,False
+Hurricane Ike (September 2008),hurricane,2008,43198.4,,False
+Hurricane Irene (August 2011),hurricane,2011,18756.7,,False
+Tropical Storm Lee (September 2011),hurricane,2011,3492.4,,False
+Hurricane Isaac (August 2012),hurricane,2012,3786.1,,False
+Hurricane Sandy (October 2012),hurricane,2012,88453.9,,False
+Hurricane Matthew (October 2016),hurricane,2016,13100.0,,False
+Hurricane Harvey (August 2017),hurricane,2017,160000.0,,False
+Hurricane Irma (September 2017),hurricane,2017,64000.0,,True
+Hurricane Florence (September 2018),hurricane,2018,30000.0,,False
+Hurricane Michael (October 2018),hurricane,2018,31218.8,,True
+Hurricane Dorian (September 2019),hurricane,2019,1980.3,,False
+Tropical Storm Imelda (September 2019),hurricane,2019,6150.0,,False
+Hurricane Hanna (July 2020),hurricane,2020,1300.8,,False
+Hurricane Isaias (August 2020),hurricane,2020,5756.1,,False
+Hurricane Laura (August 2020),hurricane,2020,28090.3,,False
+Hurricane Sally (September 2020),hurricane,2020,8801.5,,False
+Hurricane Delta (October 2020),hurricane,2020,3469.3,,False
+Hurricane Zeta (October 2020),hurricane,2020,5266.0,,False
+Tropical Storm Eta (November 2020),hurricane,2020,1766.7,,True
+Tropical Storm Elsa (July 2021),hurricane,2021,1407.1,,True
+Tropical Storm Fred (August 2021),hurricane,2021,1481.3,,True
+Hurricane Ida (August 2021),hurricane,2021,84608.1,,False
+Hurricane Nicholas (September 2021),hurricane,2021,1168.5,,False
+Hurricane Ian (September 2022),hurricane,2022,119626.0,,True
+Hurricane Nicole (November 2022),hurricane,2022,1081.2,,True
+Hurricane Idalia (August 2023),hurricane,2023,3559.7,,True
+Hurricane Beryl (July 2024),hurricane,2024,7219.0,,False
+Hurricane Debby (August 2024),hurricane,2024,2476.0,,True
+Hurricane Francine (September 2024),hurricane,2024,1291.0,,False
+Hurricane Helene (September 2024),hurricane,2024,78721.0,,False
+Hurricane Milton (October 2024),hurricane,2024,34250.0,,True
+"Severe Storms, Flash Floods, Hail, Tornadoes",severe,1981,1409.1,0.047516842105263156,False
+Midwest/Plains/Southeast Tornadoes,severe,1982,1609.0,0.03576967418546366,False
+Severe Storms,severe,1982,1579.0,0.033225584795321644,False
+"Tornadoes, Severe Storms, Floods",severe,1984,1857.4,0.04195906432748538,False
+Severe Storms and Hail,severe,1984,1356.4,0.02787280701754386,False
+Ohio and Pennsylvania Tornado Outbreak,severe,1985,1758.1,0.04361345029239766,False
+Western Severe Storms and Flooding,severe,1986,1531.1,0.03203754385964912,False
+Southern Derecho and Severe Storms,severe,1989,1406.3,0.05126798245614035,False
+Colorado Hail Storm,severe,1990,1984.5,0.044956140350877194,False
+"Severe Storms, Tornadoes",severe,1991,1509.4,0.04226904761904762,False
+Severe Storms,severe,1992,1825.8,0.04699415204678363,False
+"Hail, Tornadoes",severe,1992,2157.0,0.047689473684210525,False
+"Severe Storms, Hail",severe,1992,1683.1,0.034778070175438595,False
+Southeast Severe Weather,severe,1992,1458.5,0.04738213716108453,False
+Northern Plains and Ohio Valley Severe Weather,severe,1993,1410.4,0.025795833333333334,False
+Midwest/Plains Tornadoes,severe,1994,2108.4,0.0314093567251462,False
+Texas Hail Storm,severe,1995,1196.0,0.050998245614035084,False
+South Plains Severe Weather,severe,1995,11357.0,0.042846198830409354,False
+Mississippi and Ohio Valley Severe Weather and Flooding,severe,1997,1935.5,0.03866627680311891,False
+Western/Eastern Severe Weather and Flooding,severe,1997,1968.7,0.048872319688109164,False
+Minnesota Severe Storms/Hail,severe,1998,3164.6,0.01726315789473684,False
+"Northern Plains and Great Lakes Derecho, Tornadoes",severe,1998,2208.3,0.03208869395711502,False
+Central and Eastern Severe Storms and Flooding,severe,1998,1734.5,0.030475767543859653,False
+Oklahoma and Kansas Tornadoes,severe,1999,3823.3,0.042666374269005845,False
+Southern Severe Weather,severe,2000,1269.6,0.053479824561403516,False
+Midwest/Ohio Valley Hail and Tornadoes,severe,2001,5508.7,0.03271907894736842,False
+North Central Severe Weather,severe,2001,1194.3,0.016687719298245612,False
+Severe Storms and Tornadoes,severe,2002,3685.0,0.04209587203302373,False
+Eastern Tornadoes and Severe Storms,severe,2002,1252.8,0.044986967418546374,False
+Severe Storms/Hail,severe,2003,3451.0,0.04220122807017544,False
+Severe Storms/Tornadoes,severe,2003,7100.9,0.038530409356725144,False
+Midwest/Plains Severe Weather,severe,2003,1476.0,0.03327653508771931,False
+Southern Derecho and Eastern Severe Weather,severe,2003,1734.2,0.04192994987468672,False
+"Severe Storms, Hail, Tornadoes",severe,2004,1693.3,0.03414868421052631,False
+Colorado Hail Storms,severe,2004,1153.7,0.044956140350877194,False
+Southeast Severe Weather,severe,2005,1410.0,0.051244862155388475,False
+Severe Storms and Tornadoes,severe,2006,2113.3,0.03950909090909091,False
+Midwest/Southeast Tornadoes,severe,2006,2518.2,0.040280701754385966,False
+Midwest Tornadoes,severe,2006,3804.9,0.02575087719298246,False
+North Central Severe Weather and Tornadoes,severe,2006,1176.6,0.027369298245614036,False
+Central Severe Weather,severe,2006,1371.3,0.03057017543859649,False
+East/South Severe Weather and Flooding,severe,2007,3836.9,0.041035964912280704,False
+"Western, Central and Northeast Severe Weather",severe,2008,1473.0,0.0348029689608637,False
+Southeast Tornadoes and Severe Weather,severe,2008,1805.3,0.042654385964912285,False
+Southeast Tornadoes,severe,2008,1673.9,0.0511061403508772,False
+Southern Severe Weather,severe,2008,1528.3,0.04529181286549708,False
+Midwest Tornadoes and Severe Weather,severe,2008,4423.1,0.029187524366471734,False
+Midwest/Mid-Atlantic Severe Weather,severe,2008,2355.7,0.03001015037593985,False
+Southeast/Ohio Valley Severe Weather,severe,2009,2592.9,0.04313391812865497,False
+Midwest/Southeast Tornadoes,severe,2009,2427.9,0.04005837320574163,False
+South/Southeast Severe Weather and Tornadoes,severe,2009,2116.4,0.04260300751879699,False
+Central Derecho and Tornadoes,severe,2009,1274.2,0.0361687134502924,False
+"Midwest, South and East Severe Weather",severe,2009,1939.0,0.04149244264507423,False
+Colorado Hail Storm,severe,2009,1470.0,0.044956140350877194,False
+"Oklahoma, Kansas, and Texas Tornadoes and Severe Weather",severe,2010,4834.0,0.04332573099415205,False
+Rockies/Central/East Severe Weather,severe,2010,1306.7,0.04479629629629629,False
+Midwest/Northeast Severe Storms and Flooding,severe,2010,1375.1,0.033723099415204676,False
+Arizona Severe Weather,severe,2010,5472.0,0.03639649122807018,False
+Midwest/Southeast Tornadoes and Derecho,severe,2011,3885.3,0.0357778947368421,False
+Southeast/Midwest Tornadoes,severe,2011,3051.0,0.04006491228070175,False
+Midwest/Southeast Tornadoes,severe,2011,2882.9,0.04999122807017544,False
+Ohio Valley Derecho and Southern Tornadoes,severe,2011,1452.8,0.03908486842105263,False
+Southeast/Ohio Valley/Midwest Tornadoes,severe,2011,14310.7,0.044900809716599197,False
+Midwest/Southeast Tornadoes,severe,2011,12735.6,0.037499415204678366,False
+Midwest/Southeast Tornadoes and Severe Weather,severe,2011,2152.3,0.04122178362573099,False
+North Central Severe Weather,severe,2011,1243.2,0.024815789473684208,False
+Rockies and Midwest Derecho,severe,2011,1729.1,0.029162406015037595,False
+Midwest/Southeast Severe Weather,severe,2011,1600.4,0.01947859649122807,False
+Southeast/Ohio Valley Tornadoes,severe,2012,4317.9,0.04486023391812866,False
+Texas Tornadoes,severe,2012,1390.9,0.050998245614035084,False
+Midwest Tornadoes,severe,2012,1539.4,0.02706359649122807,False
+Midwest/Ohio Valley Severe Weather,severe,2012,4488.6,0.036727368421052634,False
+Southern Plains/Midwest/Northeast Severe Weather,severe,2012,3156.1,0.03722368421052631,False
+Rockies/Southwest Severe Weather,severe,2012,3585.0,0.0443327485380117,False
+Plains/East/Northeast Derecho,severe,2012,3986.0,0.04340964912280701,False
+Southern Severe Weather,severe,2013,1253.9,0.05044678362573099,False
+Southeast Severe Weather,severe,2013,2747.2,0.0492359649122807,False
+Midwest/Plains Severe Weather,severe,2013,1963.8,0.027710964912280703,False
+Midwest/Plains/East Tornadoes,severe,2013,3240.5,0.037232675438596485,False
+Midwest/Plains/Northeast Tornadoes,severe,2013,2448.4,0.03800977443609022,False
+Midwest Severe Weather,severe,2013,1406.7,0.014026315789473685,False
+Ohio Valley Tornadoes,severe,2013,1472.2,0.03443040935672515,False
+Plains Severe Weather,severe,2014,1908.1,0.03632456140350877,False
+Central Severe Weather,severe,2014,1221.1,0.02952,False
+Midwest/Southeast/Northeast Tornadoes and Flooding,severe,2014,2309.2,0.04231871345029241,False
+Center Severe Weather,severe,2014,1134.5,0.035542324561403514,False
+Rockies/Midwest/Eastern Severe Weather,severe,2014,4938.6,0.03681499202551835,False
+Rockies/Central Plains Severe Weather,severe,2014,2533.4,0.020991520467836255,False
+Rockies/Plains Severe Weather,severe,2014,1862.6,0.040376608187134504,False
+Midwest/Ohio Valley Severe Weather,severe,2015,2069.0,0.035960416666666675,False
+South/Southeast Severe Weather,severe,2015,1707.6,0.047473684210526314,False
+South and Southeast Severe Weather,severe,2015,1255.8,0.046168671679198005,False
+Southern Plains Tornadoes,severe,2015,1691.9,0.030714035087719294,False
+Central and Northeast Severe Weather,severe,2015,1547.1,0.03368713450292398,False
+Texas Tornadoes and Midwest Flooding,severe,2015,2609.3,0.03893001949317739,False
+Southeast and Eastern Tornadoes,severe,2016,1383.5,0.04391527347781218,False
+Southern Severe Weather,severe,2016,1609.8,0.047857309941520466,False
+North Texas Hail Storm,severe,2016,2746.1,0.047689473684210525,False
+North/Central Texas Hail Storm,severe,2016,4618.1,0.04251052631578948,False
+South/Southeast Tornadoes,severe,2016,3160.8,0.0464882456140351,False
+Plains Tornadoes and Central Severe Weather,severe,2016,2252.9,0.03713976608187135,False
+Rockies/Central Tornadoes and Severe Weather,severe,2016,1501.5,0.03092982456140351,False
+Rockies and Northeast Severe Weather,severe,2016,1920.0,0.03931478696741855,False
+Southern Tornado Outbreak and Western Storms,severe,2017,1436.5,0.046484649122807024,False
+Central/Southeast Tornado Outbreak,severe,2017,2347.8,0.04149901315789473,False
+Midwest Tornado Outbreak,severe,2017,2828.8,0.030102631578947367,False
+South/Southeast Severe Weather,severe,2017,3476.6,0.04412894736842106,False
+Southeast Severe Weather and Tornadoes,severe,2017,1259.2,0.04588016194331985,False
+South and Southeast Severe Weather,severe,2017,1152.0,0.050794444444444455,False
+Colorado Hail Storm and Central Severe Weather,severe,2017,4321.5,0.04002175438596491,False
+North Central Severe Weather and Tornadoes,severe,2017,1214.1,0.02849619883040936,False
+Minnesota Hail Storm and Upper Midwest Severe Weather,severe,2017,3031.5,0.014026315789473685,False
+Midwest Severe Weather,severe,2017,1946.7,0.03323157894736842,False
+Midwest Severe Weather,severe,2017,1838.3,0.02836432748538012,False
+Southeastern Tornadoes and Severe Weather,severe,2018,1844.1,0.05071052631578947,False
+Southern and Eastern Tornadoes and Severe Weather,severe,2018,1660.7,0.04649543859649123,False
+Central and Northeast Severe Weather,severe,2018,1751.3,0.033514802631578945,False
+Central and Eastern Severe Weather,severe,2018,1726.2,0.036426109391124874,False
+Texas Hail Storm,severe,2018,1625.0,0.050998245614035084,False
+Colorado Hail Storm,severe,2018,1193.8,0.044956140350877194,False
+Colorado Hail Storm,severe,2018,2778.8,0.0429421052631579,False
+Central and Eastern Tornadoes and Severe Weather,severe,2018,1981.6,0.0419063157894737,False
+Mountain West Severe Weather,severe,2018,1063.8,0.022178362573099415,False
+Rockies and Plains Hail Storms,severe,2018,1281.4,0.027884795321637425,False
+"Southeast, Ohio Valley and Northeast Severe Weather",severe,2019,1547.2,0.04008032581453635,False
+Texas Hail Storm,severe,2019,1903.4,0.047689473684210525,False
+Southern and Eastern Tornadoes and Severe Weather,severe,2019,1552.5,0.05226600877192983,False
+South and Southeast Severe Weather,severe,2019,1862.4,0.04783333333333334,False
+Central Severe Weather,severe,2019,1196.9,0.035803070175438594,False
+"Rockies, Central and Northeast Tornadoes and Severe Weather",severe,2019,5655.6,0.03256023391812865,False
+Colorado Hail Storms,severe,2019,1239.8,0.044956140350877194,False
+Texas Tornadoes and Central Severe Weather,severe,2019,2113.1,0.042966081871345034,False
+Southeast Tornadoes and Northern Storms and Flooding,severe,2020,1401.8,0.04273830409356725,False
+"South, East and Northeast Severe Weather",severe,2020,1532.2,0.04561309941520468,False
+Tennessee Tornadoes and Southeast Severe Weather,severe,2020,2850.0,0.03842491228070176,False
+Midwest and Ohio Valley Severe Weather,severe,2020,3120.9,0.03809883040935673,False
+North Central and Ohio Valley Hail Storms and Severe Weather,severe,2020,3543.9,0.03806629072681704,False
+Southeast and Eastern Tornado Outbreak,severe,2020,4236.2,0.04192883295194508,False
+Southern Severe Weather,severe,2020,1660.6,0.04888530701754386,False
+"Central, Southern and Eastern Severe Weather",severe,2020,1263.3,0.042064561403508775,False
+Central and Eastern Severe Weather,severe,2020,2598.9,0.035562105263157895,False
+"South, Central and Eastern Severe Weather",severe,2020,1948.6,0.047800637958532705,False
+South Texas Hail Storms,severe,2020,1722.0,0.050998245614035084,False
+Central Severe Weather,severe,2020,1459.1,0.027216447368421055,False
+Central Severe Weather - Derecho,severe,2020,13452.9,0.025563859649122805,False
+Southeast Tornadoes and Severe Weather,severe,2021,1995.8,0.04403543859649123,False
+Eastern Severe Weather,severe,2021,1601.9,0.04565625730994153,False
+Texas Hail Storms,severe,2021,1755.3,0.050998245614035084,False
+Texas and Oklahoma Severe Weather,severe,2021,3747.4,0.047689473684210525,False
+Southern Tornadoes and Southeast Severe Weather,severe,2021,1479.1,0.05044896331738438,False
+Ohio Valley Hail Storms,severe,2021,1980.1,0.027117543859649124,False
+Central Severe Storms,severe,2021,1453.6,0.03620228070175438,False
+Central Severe Storms,severe,2021,1252.8,0.024435588972431078,False
+North Central Severe Weather,severe,2021,1489.5,0.037279266347687405,False
+"Southeast, Central Tornado Outbreak",severe,2021,4463.1,0.03826666666666667,False
+Midwest Derecho and Tornado Outbreak,severe,2021,2031.5,0.026070565302144248,False
+Texas Hail Storms,severe,2022,1118.9,0.050998245614035084,False
+Southern Tornado Outbreak,severe,2022,1381.6,0.04525655314757482,False
+Southeast Tornado Outbreak,severe,2022,1544.8,0.04754561403508772,False
+Southern Severe Weather,severe,2022,2915.7,0.034500928792569656,False
+Southern and Central Severe Weather,severe,2022,1230.1,0.044380701754385965,False
+North Central Hail Storms,severe,2022,2354.4,0.014026315789473685,False
+North Central Severe Weather,severe,2022,2949.6,0.016687719298245612,False
+North Central Hail Storms,severe,2022,2625.4,0.03289248120300753,False
+Central Severe Weather,severe,2022,2044.8,0.03403179824561403,False
+Central Derecho,severe,2022,3418.6,0.03874619883040936,False
+North Central and Eastern Severe Weather,severe,2022,1433.8,0.037379532163742686,False
+Southern and Eastern Severe Weather,severe,2023,6170.0,0.04710804093567252,False
+Southern and Eastern Severe Weather,severe,2023,2956.0,0.04438724082934609,False
+Central Tornado Outbreak and Eastern Severe Weather,severe,2023,5909.8,0.039671191135734085,False
+Central and Eastern Severe Weather,severe,2023,2956.1,0.03518395989974937,False
+Central and Southern Severe Weather,severe,2023,1401.9,0.041767251461988314,False
+Central Severe Weather,severe,2023,3108.3,0.028492202729044836,False
+Southern Severe Weather,severe,2023,1372.8,0.047018128654970764,False
+Central Severe Weather,severe,2023,2222.5,0.03395087719298246,False
+Central and Eastern Tornadoes and Hail Storms,severe,2023,3563.0,0.0421221052631579,False
+Texas Hail Storms,severe,2023,1690.0,0.050998245614035084,False
+Southern Severe Weather,severe,2023,4193.2,0.045201900584795326,False
+Central and Southern Severe Weather,severe,2023,3918.7,0.04744671052631579,False
+Rockies Hail Storms and Central and Eastern Severe Weather,severe,2023,5453.9,0.03910443756449948,False
+Central Severe Weather,severe,2023,1976.8,0.034303987240829344,False
+North Central and Southeastern Severe Weather,severe,2023,1887.0,0.03831162280701754,False
+North Central and Eastern Severe Weather,severe,2023,1526.6,0.03414704944178628,False
+Northeastern and Eastern Severe Weather,severe,2023,1680.2,0.042457777777777775,False
+Minnesota Hail Storms,severe,2023,1828.3,0.01726315789473684,False
+Southern Hail Storms,severe,2023,1694.5,0.03936959064327486,False
+Southern Tornado Outbreak and East Coast Storm,severe,2024,2780.2,0.04235981620718464,False
+Southern Severe Weather,severe,2024,1072.0,0.05434298245614035,False
+Central and Eastern Severe Weather,severe,2024,1534.0,0.03713976608187135,False
+Central and Southern Severe Weather,severe,2024,6151.6,0.037667251461988314,False
+Central Tornado Outbreak and Eastern Severe Weather,severe,2024,2465.5,0.04050098684210526,False
+Southern and Eastern Severe Weather,severe,2024,2725.1,0.046845497076023396,False
+Central and Southern Tornado Outbreak,severe,2024,1697.8,0.035542324561403514,False
+"Central, Southern, Southeastern Tornado Outbreak",severe,2024,6571.0,0.04044727608494922,False
+Southern Severe Weather,severe,2024,1124.0,0.04699415204678363,False
+Southern Derecho,severe,2024,1551.0,0.051616842105263155,False
+"Central, Southern, Eastern Severe Weather",severe,2024,4907.8,0.03671657894736842,False
+Central Tornado Outbreak,severe,2024,3466.4,0.03932163742690059,False
+Texas Hail Storms,severe,2024,2348.3,0.050998245614035084,False
+Colorado Hail Storms and Southern Severe Weather,severe,2024,3012.8,0.04797719298245614,False
+Central and Eastern Severe Weather,severe,2024,1228.0,0.0290037037037037,False
+Central and Northeast Severe Weather,severe,2024,1704.0,0.03498556005398111,False
+Central and Eastern Tornado Outbreak and Severe Weather,severe,2024,2435.0,0.03713177387914231,False
+Southeastern Severe Storms,severe,2025,1516.6,0.04508561403508773,False
+Southern Severe Storms,severe,2025,1421.8,0.04753533834586467,False
+Southern Hail Storms,severe,2025,1137.4,0.047857309941520466,False
+Central Tornado Outbreak,severe,2025,10710.9,0.04170491228070175,False
+Texas Hail Storms and Flooding,severe,2025,1137.4,0.050998245614035084,False
+North Central Tornado Outbreak,severe,2025,1895.7,0.03879894736842105,False
+Central Tornado Outbreak and Flooding,severe,2025,4265.4,0.039157489878542506,False
+North Central Tornado Outbreak and Severe Storms,severe,2025,2274.9,0.03360921052631578,False
+Central Severe Storms and Northeastern Derecho,severe,2025,1232.2,0.03471671826625387,False
+Eastern Severe Storms,severe,2025,1800.9,0.03897697368421053,False
+Southeastern Hail Storms,severe,2025,1042.7,0.03280479532163743,False
+North Central and Eastern Tornado Outbreak and Severe Storms,severe,2025,6161.1,0.03203415892672859,False
+Central and Southeastern Tornado Outbreak and Severe Storms,severe,2025,2559.2,0.04288815789473684,False
+Southern Severe Storms,severe,2025,1137.4,0.04698815789473684,False
+Texas Hail Storms,severe,2025,1042.7,0.050998245614035084,False
+Southeastern and Central Severe Storms,severe,2025,2274.9,0.04809947368421052,False
+North Central and Northeast Severe Storms,severe,2025,2748.8,0.027984126984126983,False
+North Central and Eastern Severe Storms,severe,2025,1042.7,0.031834085213032576,False
+Central Severe Storms,severe,2025,1042.7,0.02840328947368421,False
+Colorado Hail and North Central Severe Storms,severe,2025,1800.9,0.0270056530214425,False
+North Central and Central Severe Storms,severe,2025,1137.4,0.027165497076023396,False
+Central and Southeastern Tornado Outbreak and Severe Storms,severe,2026,3981.0,0.044639649122807025,False
+North Central and Northeast Synoptic Wind Event,severe,2026,1800.9,0.035954636591478704,False
+Central and Eastern Tornado Outbreak and Severe Storms,severe,2026,1800.9,0.03290190058479532,False
+North Central and Central Severe Storms,severe,2026,5213.3,0.027641604010025064,False
+North Central Tornado Outbreak,severe,2026,1042.7,0.028582296650717702,False
+Central and Southern Severe Storms,severe,2026,7393.4,0.03519581646423752,False
+Southern Hail Storms,severe,2026,1042.7,0.047689473684210525,False
+Central Tornado Outbreak,severe,2026,1232.2,0.03421244019138756,False
+North Central Tornado Outbreak,severe,2026,1611.4,0.03028695175438597,False
+Rockies and South Central Severe Storms,severe,2026,1042.7,0.03996900584795322,False
+"North Central, Northeast and Eastern Severe Storms",severe,2026,1706.2,0.029156477732793524,False
+North Central and Eastern Severe Storms,severe,2026,1895.7,0.029156477732793524,False
+Midwest Derecho and Severe Storms,severe,2026,2843.6,0.02726939571150098,False
+Northeast and Eastern Severe Storms,severe,2026,1042.7,0.03453830409356724,False
+Western Fire Season (Summer 1990),wildfire,1990,1716.0,,False
+Oakland Firestorm (October 1991),wildfire,1991,7590.0,,False
+California Wildfires (Fall 1993),wildfire,1993,2989.9,,False
+Western Fire Season (Summer-Fall 1994),wildfire,1994,1544.4,,False
+Western Fire Season (Spring-Summer 2000),wildfire,2000,1978.0,,False
+Western Fire Season (Fall 2002),wildfire,2002,2301.8,,False
+California Wildfires (Fall 2003),wildfire,2003,6613.7,,False
+Numerous Wildfires (2006),wildfire,2006,2332.8,,False
+Western Wildfires (Summer 2007),wildfire,2007,4139.4,,False
+U.S. Wildfires (Fall 2008),wildfire,2008,1777.0,,False
+Western Wildfires (Summer-Fall 2009),wildfire,2009,1477.4,,False
+"Texas, New Mexico, Arizona Wildfires (Summer-Fall 2011)",wildfire,2011,2549.1,,False
+Western Wildfires (Summer-Fall 2012),wildfire,2012,2399.2,,False
+Western and Alaskan Wildfires (Summer-Fall 2015),wildfire,2015,3996.9,,False
+Western/Southeast Wildfires (Summer-Fall 2016),wildfire,2016,3137.5,,False
+"Western Wildfires, California Firestorm (Summer-Fall 2017)",wildfire,2017,23226.5,,False
+"Western Wildfires, California Firestorm (Summer-Fall 2018)",wildfire,2018,30000.0,,False
+California and Alaska Wildfires (Summer-Fall 2019),wildfire,2019,5535.0,,False
+"Western Wildfires - California, Oregon, Washington Firestorms (Fall 2020)",wildfire,2020,19904.5,,False
+Western Wildfires (2021),wildfire,2021,12064.0,,False
+Western Wildfires (Spring-Fall 2022),wildfire,2022,3327.9,,False
+New Mexico Wildfires (June 2024),wildfire,2024,1780.0,,False
+Los Angeles fires (January 2025),wildfire,2025,59591.0,,False
+Florida Freeze,winter,1981,2076.4,0.028380000000000002,False
+"Midwest/Southeast/Northeast Winter Storm, Cold Wave",winter,1982,2217.8,0.03036342857142857,False
+Freeze/Cold Wave,winter,1983,6479.5,0.029571219512195122,False
+"Winter Storm, Cold Wave",winter,1985,2502.4,0.03296068965517241,False
+Florida Freeze,winter,1985,3588.0,0.028380000000000002,False
+"Winter Storm, Cold Wave",winter,1989,1700.4,0.0346525,False
+Florida Freeze,winter,1989,5220.0,0.028380000000000002,False
+California Freeze,winter,1990,8432.0,0.025859999999999998,False
+Northeast Winter Storm,winter,1992,5512.4,0.031223999999999995,False
+East Coast Blizzard and Severe Weather,winter,1993,12214.8,0.03411499999999999,False
+"Winter Storm, Cold Wave",winter,1994,2246.3,0.032043,False
+Southeast Ice Storm,winter,1994,6444.9,0.035925000000000006,False
+Blizzard/Floods,winter,1996,6126.2,0.03335333333333334,False
+Northeast Ice Storm,winter,1998,2733.5,0.025589999999999998,False
+California Freeze,winter,1998,4875.0,0.025859999999999998,False
+Central and Eastern Winter Storm,winter,1999,1982.3,0.03389785714285713,False
+Central and Eastern Winter Storm,winter,1999,1693.4,0.029484,False
+Southeast Winter Storm,winter,2000,1320.3,0.04557428571428572,False
+California Freeze,winter,2007,2184.0,0.025859999999999998,False
+Spring Freeze,winter,2007,3188.5,0.03339333333333333,False
+Northeast Winter Storm,winter,2010,1192.8,0.036325714285714274,False
+Groundhog Day Blizzard,winter,2011,2565.7,0.03367799999999999,False
+Northeastern Winter Storm,winter,2011,1285.8,0.027049999999999998,False
+Midwest/Southeast/Northeast Winter Storm,winter,2014,2933.4,0.03616941176470588,False
+"Central and Eastern Winter storm, Cold Wave",winter,2015,3969.3,0.03365368421052632,False
+Southeast Freeze,winter,2017,1300.0,0.039446666666666665,False
+Central and Eastern Winter Storm,winter,2018,1324.6,0.035138571428571436,False
+Northeast Winter Storm,winter,2018,2786.4,0.034325999999999995,False
+"Northwest, Central, Eastern Winter Storm and Cold Wave",winter,2021,27223.2,0.036401249999999996,False
+Central and Eastern Winter Storm and Cold Wave,winter,2022,8951.7,0.031183783783783777,False
+Northeastern Winter Storm/Cold Wave,winter,2023,1838.8,0.02744,False
+Northwest Winter Storm,winter,2024,1723.8,0.03384,False
+"Central, Southern, Northeastern Winter Storm and Cold Wave",winter,2024,1948.3,0.03261,False
+Florida Freeze,winter,2026,3033.2,0.028380000000000002,False
+Central and Eastern Winter Storm,winter,2026,4265.4,0.0317325,False
+Northeast Winter Storm and Cold Wave,winter,2026,1137.4,0.02753999999999999,False

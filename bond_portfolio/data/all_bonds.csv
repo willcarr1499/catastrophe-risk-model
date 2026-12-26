@@ -1,0 +1,199 @@
+bond,issuer,area,states,perils,maturity,pay,expected_loss,label,source,left_out
+Acorn Re 2024-1 A,Acorn Re,Earthquake,CA,quake,11/05/2027,2.19,0.71,Earthquakes – U.S.,"SEC N-CSR, Pioneer CAT Bond Fund, October 31, 2024",
+Herbie Re 2022-1 A,Herbie Re,,,,01/08/2027,8.55,3.68,,,matures within a year
+Herbie Re 2026-1 A,Herbie Re,,,,01/07/2030,4.24,1.57,,,no confirmed area
+Logistics Re 2024-1 A,Logistics Re,Earthquake,CA,quake,12/21/2027,4.85,1.85,Earthquakes – U.S.,"SEC N-CSR, Pioneer CAT Bond Fund, October 31, 2024",
+Torrey Pines Re 2024-1 A,Torrey Pines Re,Earthquake,CA,quake,06/07/2027,3.08,1.07,Earthquakes – California,"SEC N-CSR, Pioneer CAT Bond Fund, October 31, 2024",
+Torrey Pines Re 2024-1 B,Torrey Pines Re,,,,06/07/2027,4.31,1.61,,,no confirmed area
+Torrey Pines Re 2025-1 A,Torrey Pines Re,,,,06/07/2028,2.83,0.97,,,no confirmed area
+Torrey Pines Re 2025-1 B,Torrey Pines Re,Earthquake,CA,quake,06/07/2028,3.72,1.34,Earthquakes – California,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Torrey Pines Re 2025-1 C,Torrey Pines Re,Earthquake,CA,quake,06/07/2028,5.25,2.04,Earthquakes – California,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Torrey Pines Re 2026-1 A,Torrey Pines Re,,,,06/07/2029,3.0,1.04,,,no confirmed area
+Torrey Pines Re 2026-1 B,Torrey Pines Re,,,,06/07/2029,3.75,1.36,,,no confirmed area
+Torrey Pines Re 2026-1 C,Torrey Pines Re,,,,06/07/2029,6.0,2.4,,,no confirmed area
+Ursa Re 2025-1 F,Ursa Re,,,,02/22/2028,6.71,2.75,Earthquake – Canada,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",area not named or not modelled: Earthquake – Canada
+Ursa Re II 2025-1 G,Ursa Re,,,,06/07/2028,7.92,3.36,,,no confirmed area
+Ursa Re II 2025-2 E,Ursa Re,,,,12/07/2029,5.12,1.98,,,no confirmed area
+Ursa Re II 2025-2 FG,Ursa Re,,,,06/07/2028,7.45,3.12,,,no confirmed area
+Veraison Re 2024-1 A,Veraison Re,Earthquake,CA,quake,03/08/2027,3.04,1.05,Earthquakes – U.S.,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",matures within a year
+Veraison Re 2025-1 A,Veraison Re,,,,03/08/2028,3.22,1.13,,,no confirmed area
+Veraison Re 2025-1 B,Veraison Re,,,,03/08/2028,4.53,1.7,,,no confirmed area
+Veraison Re 2026-1 A,Veraison Re,,,,03/08/2029,2.82,0.96,,,no confirmed area
+Veraison Re 2026-1 B,Veraison Re,,,,03/08/2029,4.17,1.54,,,no confirmed area
+1886 Re 2025-1 A,1886 Re,,,,07/09/2029,3.53,1.26,,,no confirmed area
+3264 Re 2024-1 A,3264 Re,Northeast,ME NH VT MA RI CT NY NJ PA DE MD,hurricane,07/08/2027,4.16,1.54,Windstorm – U.S. Northeast,"SEC N-CSR, Pioneer CAT Bond Fund, October 31, 2024",
+3264 Re 2024-1 B,3264 Re,Gulf coast,TX LA MS AL FL,hurricane,07/08/2027,14.86,7.19,Windstorm – U.S. Gulf,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Alamo Re 2024-1 A,Alamo Re,Texas,TX,hurricane,06/07/2027,5.47,2.14,Windstorm – Texas,"SEC N-CSR, Pioneer CAT Bond Fund, October 31, 2024",
+Alamo Re 2024-1 B,Alamo Re,Texas,TX,hurricane,06/07/2027,6.68,2.73,Windstorm – Texas,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Armor Re II 2024-1 A,Armor Re,Florida,FL,hurricane,05/07/2027,5.46,2.14,Windstorm – Florida,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Armor Re II 2024-2 A,Armor Re,Florida,FL,hurricane,01/07/2028,5.4,2.11,Windstorm – Florida,weaker: label of another bond from the same issuer,weaker label
+Bayou Re 2024-1 A,Bayou Re,Louisiana,LA,hurricane,04/30/2027,4.59,1.73,Windstorm – Louisiana,sponsor: Louisiana Citizens 2025 audit; class names there match 2024 and 2025 only,
+Bayou Re 2024-1 B,Bayou Re,Louisiana,LA,hurricane,04/30/2027,11.64,5.35,Windstorm – Louisiana,sponsor: Louisiana Citizens 2025 audit; class names there match 2024 and 2025 only,
+Bayou Re 2025-1 A,Bayou Re,Louisiana,LA,hurricane,05/08/2028,6.56,2.67,Windstorm – Louisiana,sponsor: Louisiana Citizens 2025 audit; class names there match 2024 and 2025 only,
+Bayou Re 2026-1 A,Bayou Re,Louisiana,LA,hurricane,05/08/2029,6.5,2.64,Windstorm – Louisiana,sponsor: Louisiana Citizens 2025 audit; class names there match 2024 and 2025 only,weaker label
+Blue Ridge Re 2023-1 A,Blue Ridge Re,,,,01/08/2027,3.9,1.42,,,matures within a year
+Blue Ridge Re 2023-1 B,Blue Ridge Re,,,,01/08/2027,6.52,2.65,,,matures within a year
+Blue Ridge Re 2025-1 A,Blue Ridge Re,,,,01/08/2029,3.31,1.17,,,no confirmed area
+Blue Ridge Re 2025-1 B,Blue Ridge Re,,,,01/08/2029,6.49,2.64,,,no confirmed area
+Blue Ridge Re 2025-1 C,Blue Ridge Re,,,,01/08/2029,8.82,3.82,,,no confirmed area
+Blue Ridge Re 2025-1 D,Blue Ridge Re,,,,01/08/2029,11.59,5.32,,,no confirmed area
+Bluebonnet Re 2025-1 A,Bluebonnet Re,Texas,TX,hurricane,06/07/2028,4.75,1.8,Windstorm – Texas,weaker: label of another bond from the same issuer,weaker label
+Bluebonnet Re 2025-1 B,Bluebonnet Re,Texas,TX,hurricane,06/07/2028,6.98,2.88,Windstorm – Texas,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Bluebonnet Re 2025-1 C,Bluebonnet Re,Texas,TX,hurricane,06/07/2028,9.67,4.27,Windstorm – Texas,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Cape Lookout Re 2024-1 A,Cape Lookout Re,North Carolina,NC,hurricane,04/05/2027,8.11,3.45,Windstorm – North Carolina,weaker: label of another bond from the same issuer,matures within a year
+Cape Lookout Re 2025-1 A,Cape Lookout Re,North Carolina,NC,hurricane,03/13/2028,4.96,1.9,Windstorm – North Carolina,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025 (printed with its extended maturity)",
+Cape Lookout Re 2026-1 A,Cape Lookout Re,North Carolina,NC,hurricane,03/21/2029,5.43,2.13,Windstorm – North Carolina,weaker: label of another bond from the same issuer,weaker label
+Cape Lookout Re 2026-1 B,Cape Lookout Re,North Carolina,NC,hurricane,03/21/2029,6.21,2.5,Windstorm – North Carolina,weaker: label of another bond from the same issuer,weaker label
+Charles River Re 2024-1 A,Charles River Re,,,,05/10/2027,5.61,2.21,,,no confirmed area
+Chartwell Re 2025-1 A,Chartwell Re,,,,06/07/2028,4.69,1.78,Windstorm – U.S. Multistate,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",area not named or not modelled: Windstorm – U.S. Multistate
+Chartwell Re 2025-1 B,Chartwell Re,,,,06/07/2028,5.83,2.31,Windstorm – U.S. Multistate,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",area not named or not modelled: Windstorm – U.S. Multistate
+Citrus Re 2024-1 A,Citrus Re,,,,06/07/2027,6.71,2.74,Windstorm – U.S. Regional,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",area not named or not modelled: Windstorm – U.S. Regional
+Citrus Re 2024-1 B,Citrus Re,,,,06/07/2027,7.29,3.03,Windstorm – U.S. Regional,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",area not named or not modelled: Windstorm – U.S. Regional
+Citrus Re 2025-1 A,Citrus Re,,,,06/07/2028,7.12,2.95,Windstorm – U.S. Multistate,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",area not named or not modelled: Windstorm – U.S. Multistate
+Citrus Re 2025-1 B,Citrus Re,,,,06/07/2028,3.23,1.13,Windstorm – U.S. Multistate or Windstorm – U.S. Regional,weaker: issuer has more than one label,area not named or not modelled: Windstorm – U.S. Multistate or Windstorm – U.S. Regional
+Citrus Re 2026-1 A,Citrus Re,,,,06/07/2029,5.36,2.09,Windstorm – U.S. Multistate or Windstorm – U.S. Regional,weaker: issuer has more than one label,area not named or not modelled: Windstorm – U.S. Multistate or Windstorm – U.S. Regional
+Citrus Re 2026-1 B,Citrus Re,,,,06/07/2029,6.35,2.57,Windstorm – U.S. Multistate or Windstorm – U.S. Regional,weaker: issuer has more than one label,area not named or not modelled: Windstorm – U.S. Multistate or Windstorm – U.S. Regional
+Everglades Re II 2024-1 A,Everglades Re,Florida,FL,hurricane,05/13/2027,10.33,4.63,Windstorm – Florida,sponsor: Florida Citizens documents,being redeemed early
+Everglades Re II 2024-1 B,Everglades Re,Florida,FL,hurricane,05/13/2027,11.29,5.16,Windstorm – Florida,sponsor: Florida Citizens documents,being redeemed early
+Everglades Re II 2024-1 C,Everglades Re,Florida,FL,hurricane,05/13/2027,12.62,5.9,Windstorm – Florida,sponsor: Florida Citizens documents,being redeemed early
+Everglades Re II 2025-1 A,Everglades Re,Florida,FL,hurricane,05/19/2028,6.86,2.82,Windstorm – Florida,sponsor: Florida Citizens documents,
+Everglades Re II 2025-1 B,Everglades Re,Florida,FL,hurricane,05/19/2028,7.74,3.27,Windstorm – Florida,sponsor: Florida Citizens documents,
+Everglades Re II 2025-1 C,Everglades Re,Florida,FL,hurricane,05/19/2028,8.9,3.86,Windstorm – Florida,sponsor: Florida Citizens documents,
+Everglades Re II 2025-1 D,Everglades Re,Florida,FL,hurricane,05/19/2028,10.97,4.98,Windstorm – Florida,sponsor: Florida Citizens documents,
+First Coast Re IV 2025-1 B,First Coast Re,Florida,FL,hurricane,03/10/2028,6.9,2.84,Windstorm – Florida,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Fish Pond Re 2024-1 A,Fish Pond Re,,,,01/08/2027,2.66,0.9,,,matures within a year
+Gateway Re 2024-1 AA,Gateway Re,,,,07/08/2027,4.65,1.76,Windstorm – U.S. Multistate,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",area not named or not modelled: Windstorm – U.S. Multistate
+Gateway Re 2025-1 A,Gateway Re,,,,07/07/2028,8.7,3.76,Windstorm – U.S. Multistate,weaker: label of another bond from the same issuer,area not named or not modelled: Windstorm – U.S. Multistate
+Gateway Re 2025-1 AAA,Gateway Re,,,,07/07/2028,4.23,1.57,Windstorm – U.S. Multistate,weaker: label of another bond from the same issuer,area not named or not modelled: Windstorm – U.S. Multistate
+Gateway Re 2025-1 C2,Gateway Re,,,,07/07/2027,7.77,3.28,Windstorm – U.S. Multistate,weaker: label of another bond from the same issuer,area not named or not modelled: Windstorm – U.S. Multistate
+Gateway Re 2025-2 A,Gateway Re,,,,07/07/2028,5.53,2.17,Windstorm – U.S. Multistate,weaker: label of another bond from the same issuer,area not named or not modelled: Windstorm – U.S. Multistate
+Genesee Street Re 2025-1 A,Genesee Street Re,,,,04/07/2028,3.21,1.13,,,no confirmed area
+Handshake Re 2025-1 A,Handshake Re,,,,01/08/2030,4.8,1.83,,,no confirmed area
+Hestia Re 2025-1 A,Hestia Re,Florida,FL,hurricane,03/13/2028,6.18,2.49,Windstorm – Florida,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Hestia Re 2025-1 B,Hestia Re,Florida,FL,hurricane,03/13/2028,7.9,3.35,Windstorm – Florida,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Hestia Re 2026-1 A,Hestia Re,Florida,FL,hurricane,04/16/2029,7.05,2.92,Windstorm – Florida,weaker: label of another bond from the same issuer,weaker label
+Hestia Re 2026-1 B,Hestia Re,Florida,FL,hurricane,04/16/2029,9.34,4.1,Windstorm – Florida,weaker: label of another bond from the same issuer,weaker label
+Hestia Re 2026-1 D,Hestia Re,Florida,FL,hurricane,04/16/2029,5.79,2.3,Windstorm – Florida,weaker: label of another bond from the same issuer,weaker label
+Integrity Re III 2025-1 A-1,Integrity Re,Florida,FL,hurricane,06/06/2027,7.02,2.9,Windstorm – Florida,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Integrity Re III 2025-1 A-2,Integrity Re,Florida,FL,hurricane,06/06/2028,7.27,3.03,Windstorm – Florida,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Integrity Re III 2025-1 B-1,Integrity Re,Florida,FL,hurricane,06/06/2027,8.36,3.58,Windstorm – Florida,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Integrity Re III 2025-1 B-2,Integrity Re,Florida,FL,hurricane,06/06/2028,8.68,3.75,Windstorm – Florida,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Integrity Re III 2025-1 C,Integrity Re,Florida,FL,hurricane,06/06/2028,10.9,4.94,Windstorm – Florida,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Integrity Re III 2025-1 D,Integrity Re,Florida,FL,hurricane,06/06/2027,16.57,8.2,Windstorm – Florida,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Longleaf Pine Re 2024-1 A,Longleaf Pine Re,North Carolina,NC,hurricane,05/25/2027,13.8,6.57,Windstorm – North Carolina,"SEC N-CSR, Pioneer CAT Bond Fund, October 31, 2024",
+Mayflower Re 2024-1 A,Mayflower Re,Northeast,MA,hurricane,07/08/2027,3.65,1.31,Windstorm – Massachusetts,"SEC N-CSR, Pioneer CAT Bond Fund, October 31, 2024",
+Mayflower Re 2025-1 A,Mayflower Re,,,,07/07/2028,2.7,0.91,,,no confirmed area
+Meritage Re 2026-1 A,Meritage Re,,,,03/08/2029,5.99,2.39,,,no confirmed area
+Merna Re II 2025-1 A,Merna Re,,,,07/07/2028,6.94,2.86,Windstorm – Florida or Windstorm – Texas,weaker: issuer has more than one label,area not named or not modelled: Windstorm – Florida or Windstorm – Texas
+Merna Re II 2025-2 A,Merna Re,Texas,TX,hurricane,07/07/2028,6.52,2.65,Windstorm – Texas,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Nature Coast Re 2024-1 A,Nature Coast Re,,,,06/07/2028,10.83,4.9,,,no confirmed area
+Nature Coast Re 2025-1 A,Nature Coast Re,,,,01/16/2029,10.97,4.98,,,no confirmed area
+Nature Coast Re 2025-2 A,Nature Coast Re,,,,04/10/2029,8.72,3.77,,,no confirmed area
+Nature Coast Re 2026-1 A,Nature Coast Re,,,,02/26/2030,8.18,3.49,,,no confirmed area
+Palm Re 2024-1 A,Palm Re,Florida,FL,hurricane,06/07/2027,6.09,2.44,Windstorm – Florida,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Palm Re 2025-1 A,Palm Re,Florida,FL,hurricane,06/07/2028,6.52,2.65,Windstorm – Florida,weaker: label of another bond from the same issuer,weaker label
+Palm Re 2026-1 A,Palm Re,Florida,FL,hurricane,06/07/2029,5.03,1.94,Windstorm – Florida,weaker: label of another bond from the same issuer,weaker label
+Purple Re 2024-1 A,Purple Re,Florida,FL,hurricane,06/07/2027,6.34,2.56,Windstorm – Florida,"SEC N-CSR, Pioneer CAT Bond Fund, October 31, 2024",
+Purple Re 2025-1 A,Purple Re,Florida,FL,hurricane,06/07/2028,5.56,2.19,Windstorm – Florida,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Purple Re 2025-1 B,Purple Re,Florida,FL,hurricane,06/07/2028,6.33,2.56,Windstorm – Florida,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Recoletos Re DAC 2024-1 A,Recoletos Re DAC,,,,01/07/2028,5.04,1.94,,,no confirmed area
+Sabine Re 2024-1 A,Sabine Re,,,,04/07/2027,5.97,2.38,,,matures within a year
+Sabine Re 2026-1 A,Sabine Re,,,,04/08/2030,5.57,2.19,,,no confirmed area
+Solis Re 2025-1 A,Solis Re,,,,07/07/2028,2.95,1.01,,,no confirmed area
+Torrey Pines Re 2026-1 D,Torrey Pines Re,,,,06/07/2029,2.75,0.93,,,no confirmed area
+Windrose Re 2026-1 A,Windrose Re,,,,02/13/2029,5.58,2.2,,,no confirmed area
+Windrose Re 2026-1 B,Windrose Re,,,,02/13/2029,7.83,3.31,,,no confirmed area
+Windrose Re 2026-1 C,Windrose Re,,,,02/13/2029,12.28,5.71,,,no confirmed area
+Winston Re 2024-1 A,Winston Re,,,,02/26/2027,6.1,2.45,,,matures within a year
+Winston Re 2024-1 B,Winston Re,,,,02/26/2027,7.6,3.19,,,matures within a year
+Winston Re 2025-1 A,Winston Re,,,,02/21/2028,5.79,2.3,,,no confirmed area
+Winston Re 2026-1 A,Winston Re,,,,05/04/2029,4.75,1.81,,,no confirmed area
+Winston Re 2026-1 B,Winston Re,,,,05/04/2029,5.25,2.04,,,no confirmed area
+Winston Re 2026-1 C,Winston Re,,,,05/04/2029,6.0,2.4,,,no confirmed area
+Aquila Re I 2024-1 A-1,Aquila Re,National,US,hurricane severe winter wildfire quake,06/07/2027,3.49,1.24,Multiperil – U.S.,"SEC N-CSR, Pioneer CAT Bond Fund, October 31, 2024",
+Aquila Re I 2024-1 B-1,Aquila Re,National,US,hurricane severe winter wildfire quake,06/07/2027,5.11,1.97,Multiperil – U.S.,"SEC N-CSR, Pioneer CAT Bond Fund, October 31, 2024",
+Armor Re II 2026-1 A,Armor Re,,,,06/07/2029,5.0,1.92,,,no confirmed area
+Armor Re II 2026-1 B,Armor Re,,,,06/07/2029,14.75,7.13,,,no confirmed area
+Baldwin Re 2023-1 A,Baldwin Re,National,US,hurricane severe winter wildfire quake,07/07/2027,3.26,1.15,Multiperil – U.S.,"SEC N-CSR, Pioneer CAT Bond Fund, October 31, 2024",
+Baldwin Re 2025-1 A,Baldwin Re,,,,07/09/2029,3.33,1.17,,,no confirmed area
+Bluebonnet Re 2025-2 A,Bluebonnet Re,Texas,TX,hurricane,06/07/2027,9.85,4.37,Windstorm – Texas,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Bonanza Re 2024-1 B,Bonanza Re,,,,12/19/2027,3.79,1.38,,,no confirmed area
+Bonanza Re 2024-1 C,Bonanza Re,,,,12/19/2027,5.23,2.03,,,no confirmed area
+Bridge Street Re 2025-1 A,Bridge Street Re,National,US,hurricane severe winter wildfire quake,01/07/2028,3.82,1.39,Multiperil – U.S. & Canada,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Commonwealth Re 2025-1 A,Commonwealth Re,,,,07/10/2028,2.94,1.01,,,no confirmed area
+Easton Re 2024-1 A,Easton Re,National,US,hurricane severe winter wildfire quake,01/08/2027,6.35,2.57,Multiperil – U.S. & Canada,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",matures within a year
+Finca Re 2025-1 A,Finca Re,National,US,hurricane severe winter wildfire quake,06/07/2028,4.58,1.73,Multiperil – U.S.,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Foundation Re 2023-1 A,Foundation Re,,,,01/08/2027,4.02,1.48,,,matures within a year
+Foundation Re 2026-1 A,Foundation Re,,,,01/07/2030,3.44,1.22,,,no confirmed area
+Four Lakes Re 2023-1 A,Four Lakes Re,,,,01/07/2027,5.03,1.93,,,matures within a year
+Four Lakes Re 2024-1 A,Four Lakes Re,,,,01/07/2028,4.46,1.67,,,no confirmed area
+Four Lakes Re 2024-1 B,Four Lakes Re,,,,01/07/2028,8.06,3.43,,,no confirmed area
+Four Lakes Re 2025-1 A,Four Lakes Re,,,,01/08/2029,3.33,1.17,,,no confirmed area
+Four Lakes Re 2025-1 B,Four Lakes Re,,,,01/08/2029,6.42,2.6,,,no confirmed area
+Fuchsia 2 2024-1 A,Fuchsia 2,,,,04/06/2028,4.12,1.52,,,no confirmed area
+Fuchsia 2023-1 A,Fuchsia,,,,04/06/2027,7.05,2.91,,,matures within a year
+Galileo Re 2023-1 A,Galileo Re,National,US,hurricane severe winter wildfire quake,01/07/2028,5.21,2.02,Multiperil – U.S. & Canada,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Herbie Re 2024-2 A,Herbie Re,,,,01/08/2029,7.28,3.03,,,no confirmed area
+Herbie Re 2024-2 B,Herbie Re,National,US,hurricane severe winter wildfire quake,01/08/2029,9.95,4.42,Multiperil – U.S.,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Herbie Re 2024-2 C,Herbie Re,National,US,hurricane severe winter wildfire quake,01/08/2027,25.07,13.55,Multiperil – U.S.,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",matures within a year
+High Point Re 2023-1 A,High Point Re,,,,01/06/2027,4.42,1.65,,,matures within a year
+Locke Tavern Re 2026-1 A,Locke Tavern Re,,,,04/09/2029,3.37,1.19,,,no confirmed area
+Locke Tavern Re 2026-1 B,Locke Tavern Re,,,,04/09/2029,4.38,1.64,,,no confirmed area
+Matterhorn Re 2026-1 B,Matterhorn Re,,,,02/16/2029,12.37,5.76,,,no confirmed area
+Merna Re II 2024-1 A,Merna Re,National,US,hurricane severe winter wildfire quake,07/07/2027,5.06,1.95,Multiperil – U.S.,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Merna Re II 2024-2 A,Merna Re,Florida,FL,hurricane,07/07/2027,6.56,2.67,Windstorm – Florida,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Merna Re II 2024-3 A,Merna Re,National,US,hurricane severe winter wildfire quake,07/07/2027,6.28,2.54,Multiperil – U.S.,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Merna Re II 2025-3 A,Merna Re,National,US,hurricane severe winter wildfire quake,07/07/2028,5.37,2.09,Multiperil – U.S.,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Merna Re II 2025-4 A,Merna Re,,,,07/07/2028,7.01,2.89,,,no confirmed area
+Mona Lisa Re 2024-1 A,Mona Lisa Re,National,US,hurricane severe winter wildfire quake,06/25/2027,5.77,2.29,Multiperil – U.S. & Canada,"SEC N-CSR, Pioneer CAT Bond Fund, October 31, 2024",
+Mona Lisa Re 2025-1 A,Mona Lisa Re,,,,01/08/2029,7.64,3.21,,,no confirmed area
+Mona Lisa Re 2025-1 B,Mona Lisa Re,,,,01/07/2028,10.37,4.65,,,no confirmed area
+Montoya Re 2025-2 A,Montoya Re,,,,04/09/2030,5.24,2.03,,,no confirmed area
+Mystic Re IV 2025-1 A,Mystic Re,,,,01/10/2028,4.8,1.83,,,no confirmed area
+Mystic Re IV 2025-1 B,Mystic Re,,,,01/10/2028,9.25,4.05,,,no confirmed area
+Mystic Re IV 2025-1 C,Mystic Re,,,,01/10/2028,16.88,8.39,,,no confirmed area
+Mystic Re IV 2026-1 A,Mystic Re,,,,01/08/2029,3.5,1.25,,,no confirmed area
+Mystic Re IV 2026-1 B,Mystic Re,,,,01/08/2029,7.32,3.05,,,no confirmed area
+One Shield Re 2026-1 A,One Shield Re,,,,04/27/2029,8.02,3.41,,,no confirmed area
+Puerto Rico Parametric Re 2024-1 A,Puerto Rico Parametric Re,,,,06/07/2027,5.04,1.94,Multiperil – Puerto Rico,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",area not named or not modelled: Multiperil – Puerto Rico
+Residential Re 2023-I Class 14,Residential Re,,,,06/06/2027,6.02,2.4,,,no confirmed area
+Residential Re 2023-II Class 3,Residential Re,,,,12/06/2027,7.07,2.92,,,no confirmed area
+Residential Re 2023-II Class 5,Residential Re,,,,12/06/2027,3.76,1.36,,,no confirmed area
+Residential Re 2024-I Class 14,Residential Re,,,,06/06/2028,6.44,2.61,,,no confirmed area
+Residential Re 2024-II Class 2,Residential Re,,,,12/06/2028,11.88,5.48,,,no confirmed area
+Residential Re 2024-II Class 3,Residential Re,,,,12/06/2028,6.5,2.64,,,no confirmed area
+Residential Re 2024-II Class 4,Residential Re,,,,12/06/2028,4.64,1.76,,,no confirmed area
+Residential Re 2025-I Class 13,Residential Re,,,,06/06/2029,12.93,6.08,,,no confirmed area
+Residential Re 2025-I Class 14,Residential Re,,,,06/06/2029,6.91,2.84,,,no confirmed area
+Residential Re 2025-I Class 15,Residential Re,,,,06/06/2029,4.91,1.88,,,no confirmed area
+Residential Re 2025-II Class 2,Residential Re,,,,12/06/2029,10.61,4.78,,,no confirmed area
+Residential Re 2025-II Class 5,Residential Re,,,,12/06/2029,3.57,1.28,,,no confirmed area
+Riverfront Re 2025 A,Riverfront Re,,,,01/08/2029,3.7,1.33,,,no confirmed area
+Riverfront Re 2025 B,Riverfront Re,,,,01/08/2029,7.04,2.91,,,no confirmed area
+Sanders Re II 2024-3 A,Sanders Re,National,US,hurricane severe winter wildfire quake,04/07/2029,3.54,1.26,Multiperil – U.S.,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Sanders Re II 2024-3 B,Sanders Re,National,US,hurricane severe winter wildfire quake,04/07/2029,4.98,1.91,Multiperil – U.S.,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Sanders Re II 2025-1 A,Sanders Re,,,,04/07/2028,3.0,1.04,,,no confirmed area
+Sanders Re II 2025-1 A-2,Sanders Re,,,,04/08/2030,3.13,1.09,,,no confirmed area
+Sanders Re II 2025-1 B-1,Sanders Re,,,,04/07/2028,3.52,1.26,,,no confirmed area
+Sanders Re II 2025-1 B-2,Sanders Re,,,,04/08/2030,3.57,1.28,,,no confirmed area
+Sanders Re II 2025-2 A-1,Sanders Re,,,,06/07/2028,5.4,2.11,,,no confirmed area
+Sanders Re III 2022-3 A,Sanders Re,,,,04/07/2027,3.46,1.23,,,matures within a year
+Sanders Re III 2023-1 A,Sanders Re,National,US,hurricane severe winter wildfire quake,04/07/2027,3.75,1.36,Multiperil – U.S.,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",matures within a year
+Sanders Re III 2023-1 B,Sanders Re,,,,04/07/2027,16.7,8.29,,,matures within a year
+Sanders Re III 2024-1 A,Sanders Re,National,US,hurricane severe winter wildfire quake,04/07/2028,3.85,1.4,Multiperil – U.S.,"SEC N-CSR, Pioneer ILS Interval Fund, October 31, 2025",
+Sanders Re III 2026-1B B-1,Sanders Re,,,,04/08/2030,5.03,1.93,,,no confirmed area
+Sanders Re III 2026-1B B-2,Sanders Re,,,,04/07/2031,5.09,1.96,,,no confirmed area
+Sanders Re IV 2026-1A A-1,Sanders Re,,,,04/08/2030,3.61,1.29,,,no confirmed area
+Sanders Re IV 2026-1A A-2,Sanders Re,,,,04/07/2031,3.58,1.28,,,no confirmed area
+Skyline Re II 2025-1 A,Skyline Re,,,,01/07/2030,3.63,1.31,,,no confirmed area
+Titania Re 2024-1 A,Titania Re,,,,11/26/2027,5.81,2.3,,,no confirmed area
+Titania Re 2024-1 B,Titania Re,,,,11/26/2027,10.24,4.58,,,no confirmed area
+Titania Re 2026-1 A,Titania Re,,,,04/30/2029,7.52,3.15,,,no confirmed area
+Titania Re 2026-1 B,Titania Re,,,,04/30/2029,15.03,7.29,,,no confirmed area
+Topanga Re 2025-1 A,Topanga Re,,,,01/07/2030,4.89,1.87,,,no confirmed area
+Topanga Re 2025-1 B,Topanga Re,,,,01/07/2030,5.92,2.36,,,no confirmed area
+Yosemite Re 2025-1 A,Yosemite Re,,,,06/07/2028,5.21,2.02,,,no confirmed area
+Golden Bear Re 2026-1 A,Golden Bear Re,,,,01/08/2029,9.16,4.0,,,no confirmed area
+Golden Bear Re 2026-2 A,Golden Bear Re,,,,03/07/2029,9.44,4.15,,,no confirmed area
+Greengrove Re 2025-1 A,Greengrove Re,,,,04/07/2028,6.42,2.6,,,no confirmed area
+Luca Re 2025-1 A,Luca Re,,,,07/22/2028,6.4,2.59,,,no confirmed area

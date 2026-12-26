@@ -1,0 +1,15 @@
+date,fund,url,note
+2021-10-31,Stone Ridge Trust II,https://www.sec.gov/Archives/edgar/data/1581005/000119312522004592/d265734dncsr.htm,full US list
+2023-04-30,Stone Ridge Trust II,https://www.sec.gov/Archives/edgar/data/1581005/000119312523183618/d516275dncsrs.htm,full US list
+2023-10-31,Stone Ridge Trust II,https://www.sec.gov/Archives/edgar/data/1581005/000119312524004350/d833911dncsr.htm,full US list
+2024-04-30,Stone Ridge Trust II,https://www.sec.gov/Archives/edgar/data/1581005/000119312524176148/d824914dncsrs.htm,full US list
+2024-10-31,Stone Ridge High Yield Reinsurance Risk Premium Fund,https://www.sec.gov/Archives/edgar/data/1559992/000113322825000399/tar-efp12578_ncsr.htm,wind list readable only to Lower Ferry Re 2023-1 A
+2024-10-31,Pioneer CAT Bond Fund,https://www.sec.gov/Archives/edgar/data/1140157/000119312525002052/d824436dncsr.htm,fills the wind bonds after Lower Ferry Re 2023-1 A; also areas
+2025-04-30,Stone Ridge High Yield Reinsurance Risk Premium Fund,https://www.sec.gov/Archives/edgar/data/1559992/000113322825007053/srt-efp16306_ncsrs.htm,full US list
+2025-10-31,Stone Ridge High Yield Reinsurance Risk Premium Fund,https://www.sec.gov/Archives/edgar/data/1559992/000113322826000275/tia-efp20623_ncsr.htm,full US list
+2026-04-30,Stone Ridge High Yield Reinsurance Risk Premium Fund,https://www.sec.gov/Archives/edgar/data/1559992/000113322826010230/srti-efp25317_ncsrs.htm,in expected_loss/data/us_bonds_april_2026.csv
+areas,Pioneer ILS Interval Fund April 2023,https://www.sec.gov/Archives/edgar/data/1616037/000119312523183360/d340398dncsrs.htm,area headings
+areas,Pioneer ILS Interval Fund October 2023,https://www.sec.gov/Archives/edgar/data/1616037/000119312524001474/d945843dncsr.htm,area headings
+areas,Pioneer CAT Bond Fund October 2023,https://www.sec.gov/Archives/edgar/data/1140157/000119312524001467/d641984dncsr.htm,area headings
+areas,Pioneer ILS Interval Fund April 2024,https://www.sec.gov/Archives/edgar/data/1616037/000119312524176190/d826782dncsrs.htm,area headings
+areas,Pioneer ILS Interval Fund October 2024,https://www.sec.gov/Archives/edgar/data/1616037/000119312525002053/d847471dncsr.htm,area headings

@@ -1,0 +1,40 @@
+{
+ "count_error": {
+  "all years": 3.395467463315057,
+  "last five years": 2.4,
+  "trend": 2.328595331545977
+ },
+ "count_method": "trend",
+ "severe_a_year": {
+  "all years": 9.277777777777779,
+  "last five years": 13.0,
+  "trend": 15.230518154771
+ },
+ "florida_error": {
+  "together": 0.9925904988407238,
+  "florida apart": 0.8961515469637981
+ },
+ "size_error": {
+  "none": 0.7780448659443562,
+  "size": 0.6959563583254141,
+  "year": 0.7320952739964496
+ },
+ "florida_apart": true,
+ "hurricane_part": {
+  "share": {
+   "mu": 0.2808610559778292,
+   "slope": -0.3679492231131591,
+   "sd": 0.6178434518593137,
+   "typical": -3.069309208615473
+  },
+  "share_florida": {
+   "mu": -4.884670712149401,
+   "sd": 1.0412933252671157
+  }
+ },
+ "smaller": {
+  "mu": -3.390929260893002,
+  "sd": 0.4330581716621582
+ },
+ "simulation_error_var_99": 32.21554650447768
+}

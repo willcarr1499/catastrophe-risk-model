@@ -1,0 +1,18 @@
+event,ids,year,allstate_gross,national_cost,florida,source,note
+Katrina,AL122005,2005,3600,125029.5,0,https://www.sec.gov/Archives/edgar/data/0000899051/000104746909001878/a2189233z10-k.htm,
+Rita,AL182005,2005,1055,18500.1,0,https://www.sec.gov/Archives/edgar/data/899051/000110465905051595/a05-17614_110q.htm,$850 million plus $205 million recovered
+Gustav,AL072008,2008,459,5997.0,0,https://www.insurancejournal.com/news/national/2008/10/23/94933.htm,
+Ike,AL092008,2008,1190,29998.8,0,https://www.insurancejournal.com/news/national/2008/10/23/94933.htm,$944 million plus $246 million recovered
+Irene,AL092011,2011,500,13494.0,0,https://www.insurancejournal.com/news/national/2011/10/20/220868.htm,about
+Sandy,AL182012,2012,1280,65039.6,0,https://insurancejournal.com/news/national/2012/11/28/272021.htm,all October 2012 losses
+Harvey,AL092017,2017,576,125000.0,0,https://www.prnewswire.com/news-releases/allstate-announces-august-2017-catastrophe-loss-estimate-300523578.html,
+Isaias,AL092020,2020,200,4757.0,0,https://www.sec.gov/Archives/edgar/data/899051/000089905120000060/exhibit99newsrelease91.htm,
+Laura,AL132020,2020,494,23215.0,0,https://www.sec.gov/Archives/edgar/data/899051/000089905120000069/exhibit99newsrelease10.htm,$430 million plus $64 million added in September
+Zeta and Delta,AL262020 AL282020,2020,293,7219.0,0,https://www.businesswire.com/news/home/20201119005749/en/Allstate-Announces-October-2020-Catastrophe-Losses,about 85% of October losses of $345 million
+Ida,AL092021,2021,1400,73572.0,0,https://www.sec.gov/Archives/edgar/data/899051/000089905121000084/exhibit99newsrelease91621.htm,
+Beryl,AL022024,2024,226,7219.0,0,https://www.reinsurancene.ws/allstate-pegs-beryl-losses-at-226m-total-catastrophe-losses-for-july-at-587m/,
+Helene,AL092024,2024,774,78721.0,0,https://www.sec.gov/Archives/edgar/data/899051/000089905124000085/exhibit99newsrelease112124.htm,$630 million plus $144 million mostly for Helene in October
+2004 four storms,AL032004 AL062004 AL092004 AL112004,2004,1807,53796.5,1,https://www.sec.gov/Archives/edgar/data/899051/000104746904031283/a2144964zex-99.htm,Charley Frances Ivan Jeanne together
+Michael,AL142018,2018,136,24975.0,1,https://www.businesswire.com/news/home/20181115005513/en/,"Allstate release, November 15 2018; does not say if before reinsurance"
+Ian,AL092022,2022,671,111800.0,1,https://www.reinsurancene.ws/allstate-to-recover-45-of-671m-hurricane-ian-loss-from-reinsurers/,
+Milton,AL142024,2024,102,34250.0,1,https://www.sec.gov/Archives/edgar/data/899051/000089905124000085/exhibit99newsrelease112124.htm,

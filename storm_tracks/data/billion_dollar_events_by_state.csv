@@ -1,0 +1,389 @@
+event,name,family,begin,end,cost,states
+0,Southern Severe Storms and Flooding,flood,1980-04-10,1980-04-17,2756400000.0,AR LA MS
+1,Hurricane Allen,hurricane,1980-08-07,1980-08-11,2236200000.0,LA TX
+2,Florida Freeze,winter,1981-01-12,1981-01-14,2076400000.0,FL
+3,"Severe Storms, Flash Floods, Hail, Tornadoes",severe,1981-05-05,1981-05-10,1409100000.0,AL KS LA OK TX
+4,"Midwest/Southeast/Northeast Winter Storm, Cold Wave",winter,1982-01-08,1982-01-16,2217800000.0,AL AR CT DE FL GA IA IL IN KS KY LA MA MD ME MI MN MO MS NC ND NH NJ NY OH OK PA RI SC TN TX VA VT WI WV
+5,Midwest/Plains/Southeast Tornadoes,severe,1982-04-02,1982-04-04,1609000000.0,AL AR CO IA IL IN KS KY LA MI MN MO MS NE OH OK PA TN TX WI WV
+6,Severe Storms,severe,1982-05-31,1982-06-10,1579000000.0,CT IA IL IN KS KY MA MO OH OK SC TX
+7,Gulf States Storms and Flooding,flood,1982-12-01,1983-01-15,4946200000.0,AL AR FL LA MS
+8,Western Storms and Flooding,flood,1982-12-13,1983-03-31,4828700000.0,AZ CA ID MT OR UT WA
+9,Hurricane Alicia,hurricane,1983-08-17,1983-08-20,9450000000.0,TX
+10,Arizona Flooding,flood,1983-09-29,1983-10-03,1252000000.0,AZ
+11,Freeze/Cold Wave,winter,1983-12-15,1983-12-25,6479500000.0,AL AR CO CT DE FL GA IA ID IL IN KS KY LA MA MD MI MN MO MS MT NC ND NE NJ NY OH OK OR PA RI SC SD TN TX UT VA WA WI WV WY
+12,"Tornadoes, Severe Storms, Floods",severe,1984-03-27,1984-04-07,1857400000.0,AR CT FL GA IL MA MD MO NC NJ NY PA RI SC VA
+13,Severe Storms and Hail,severe,1984-06-13,1984-06-17,1356400000.0,CO SD
+14,"Winter Storm, Cold Wave",winter,1985-01-19,1985-01-22,2502400000.0,AL AR CT DE FL GA IA IL IN KY LA MD MI MN MO MS NC NJ NY OH OK PA RI SC TN TX VA WI WV
+15,Florida Freeze,winter,1985-01-20,1985-01-22,3588000000.0,FL
+16,Ohio and Pennsylvania Tornado Outbreak,severe,1985-05-31,1985-05-31,1758100000.0,NY OH PA
+17,Hurricane Elena,hurricane,1985-08-30,1985-09-03,3788400000.0,AL FL LA MS
+18,Hurricane Gloria,hurricane,1985-09-26,1985-09-28,2491300000.0,CT DE MA MD ME NC NH NJ NY PA RI VA VT
+19,Hurricane Juan,hurricane,1985-10-27,1985-10-31,4340400000.0,AL FL LA MS
+20,"Virginia, West Virginia, Pennsylvania and Maryland Flooding",flood,1985-11-03,1985-11-08,4060000000.0,MD PA VA WV
+21,Western Severe Storms and Flooding,severe,1986-02-14,1986-02-16,1531100000.0,CA CO NV OR WY
+22,Michigan Flooding,flood,1986-09-10,1986-09-12,1144000000.0,MI
+23,Southern Derecho and Severe Storms,severe,1989-05-01,1989-05-06,1406300000.0,GA LA MS NC OK SC TX VA
+24,Tropical Storm Allison,hurricane,1989-06-26,1989-06-28,1485900000.0,LA MS TX
+25,Hurricane Hugo,hurricane,1989-09-21,1989-09-22,22679700000.0,NC SC VA
+26,"Winter Storm, Cold Wave",winter,1989-12-21,1989-12-26,1700400000.0,AL AR CT FL GA IL IN KY LA ME MO MS NC NH NY OH OK PA SC TN TX VA VT WV
+27,Florida Freeze,winter,1989-12-23,1989-12-25,5220000000.0,FL
+28,Southern Flooding,flood,1990-05-11,1990-05-19,2456900000.0,AR LA OK TX
+29,Colorado Hail Storm,severe,1990-07-11,1990-07-11,1984500000.0,CO
+30,California Freeze,winter,1990-12-18,1990-12-25,8432000000.0,CA
+31,"Severe Storms, Tornadoes",severe,1991-03-26,1991-03-29,1509400000.0,AL GA IL IN KS KY MI MO NC NY OH PA SC TN
+32,Hurricane Bob,hurricane,1991-08-18,1991-08-20,3471800000.0,CT MA ME NC NY RI
+33,Severe Storms,severe,1992-03-24,1992-03-25,1825800000.0,FL LA TX
+34,"Hail, Tornadoes",severe,1992-04-28,1992-04-29,2157000000.0,OK TX
+35,"Severe Storms, Hail",severe,1992-06-19,1992-06-20,1683100000.0,KS OK
+36,Hurricane Andrew,hurricane,1992-08-23,1992-08-27,60480000000.0,FL LA
+37,Hurricane Iniki,hurricane,1992-09-11,1992-09-12,6913000000.0,HI
+38,Southeast Severe Weather,severe,1992-11-21,1992-11-23,1458500000.0,AL AR GA IN KY LA MS NC OH TN TX
+39,Northeast Winter Storm,winter,1992-12-10,1992-12-13,5512400000.0,CT DE MA MD NJ NY PA RI VA WV
+40,East Coast Blizzard and Severe Weather,winter,1993-03-11,1993-03-14,12214800000.0,AL CT DE FL GA KY LA MA MD ME MS NC NH NJ NY OH PA RI SC TN TX VA VT WV
+41,Midwest Flooding,flood,1993-06-27,1993-08-15,46323600000.0,IA IL IN KS MN MO ND NE SD WI
+42,Northern Plains and Ohio Valley Severe Weather,severe,1993-07-08,1993-07-10,1410400000.0,IA IL KS MN MO ND NE OH
+43,"Winter Storm, Cold Wave",winter,1994-01-17,1994-01-20,2246300000.0,CT DE IL IN KY MA MD ME NC NH NJ NY OH PA RI SC TN VA VT WV
+44,Southeast Ice Storm,winter,1994-02-08,1994-02-13,6444900000.0,AL AR CT DE GA KY LA MA MD MS NC NJ NY PA RI SC TN TX VA WV
+45,Midwest/Plains Tornadoes,severe,1994-04-25,1994-04-27,2108400000.0,AR CO IA IL IN KS MN MO NE OK SD TX
+46,Tropical Storm Alberto,hurricane,1994-07-07,1994-07-10,2126800000.0000002,AL FL GA
+47,Texas Flooding,flood,1994-10-16,1994-10-25,2110000000.0,TX
+48,California Flooding,flood,1995-01-01,1995-03-31,5250000000.0,CA
+49,Texas Hail Storm,severe,1995-04-28,1995-04-28,1196000000.0,TX
+50,South Plains Severe Weather,severe,1995-05-05,1995-05-07,11357000000.0,IL LA MO MS OK TX
+51,Hurricane Erin,hurricane,1995-08-01,1995-08-07,1751000000.0,AL FL MS
+52,Hurricane Marilyn,hurricane,1995-09-15,1995-09-17,4326000000.0,
+53,Hurricane Opal,hurricane,1995-10-04,1995-10-06,9612500000.0,AL FL GA NC SC TN
+54,Blizzard/Floods,winter,1996-01-01,1996-01-31,6126200000.0,AR CT DE KY MA MD MO NC NJ NY OH PA RI SC TN TX VA WV
+55,Pacific Northwest Severe Flooding,flood,1996-02-07,1996-02-12,2056900000.0,ID MT OR WA
+56,Hurricane Fran,hurricane,1996-09-05,1996-09-08,10014000000.0,MD NC OH PA SC VA WV
+57,New England Flooding,flood,1996-10-19,1996-10-22,1352000000.0,CT MA ME
+58,West Coast Flooding,flood,1997-01-01,1997-01-11,5973600000.0,CA ID MT NV OR WA
+59,Northern Plains Flooding,flood,1997-02-03,1997-05-24,7279500000.0,MN ND SD
+60,Mississippi and Ohio Valley Severe Weather and Flooding,severe,1997-02-28,1997-03-05,1935500000.0,AR CT GA KY MA ME MS NC NH NJ NY OH PA RI TN TX VT WV
+61,Western/Eastern Severe Weather and Flooding,severe,1997-12-01,1998-02-28,1968700000.0,AL CA FL GA LA MS NC SC TX
+62,Northeast Ice Storm,winter,1998-01-05,1998-01-09,2733500000.0,ME NH NY VT
+63,Minnesota Severe Storms/Hail,severe,1998-05-15,1998-05-15,3164600000.0,MN
+64,"Northern Plains and Great Lakes Derecho, Tornadoes",severe,1998-05-30,1998-06-02,2208300000.0,IA KY MA MD MI MN NC NH NJ NY OH PA SD TN VA VT WI WV
+65,Central and Eastern Severe Storms and Flooding,severe,1998-06-20,1998-06-24,1734500000.0,CT IA IL IN KS MA MI MN MO NJ NY OH PA RI WI WV
+66,Tropical Storm Frances,hurricane,1998-08-08,1998-08-13,1351000000.0,LA TX
+67,Hurricane Bonnie,hurricane,1998-08-27,1998-08-29,1891400000.0,NC SC VA
+68,Hurricane Georges,hurricane,1998-09-20,1998-09-29,11550100000.0,AL FL LA MS
+69,Texas Flooding,flood,1998-10-16,1998-10-24,1808800000.0,TX
+70,California Freeze,winter,1998-12-20,1998-12-28,4875000000.0,CA
+71,Central and Eastern Winter Storm,winter,1999-01-01,1999-01-04,1982300000.0,AL AR CT DE FL GA IL IN KY LA MA MD ME MO MS NC NJ NY OH OK PA RI SC TN TX VA VT WV
+72,Central and Eastern Winter Storm,winter,1999-01-13,1999-01-16,1693400000.0,CT IL IN MA MD ME MI NH NJ NY OH PA VA VT WV
+73,Oklahoma and Kansas Tornadoes,severe,1999-05-03,1999-05-06,3823300000.0,AL AR FL GA IL IN KS KY LA MO MS NC NE OH OK SC TN TX
+74,Hurricane Floyd,hurricane,1999-09-14,1999-09-16,12203200000.0,CT DE MA MD NC NH NJ NY PA RI SC VA VT
+75,Southeast Winter Storm,winter,2000-01-21,2000-01-24,1320300000.0,AL GA LA NC SC TN VA
+76,Southern Severe Weather,severe,2000-03-28,2000-03-29,1269600000.0,LA TX
+77,South Florida Flooding,flood,2000-10-03,2000-10-04,1629000000.0,FL
+78,Midwest/Ohio Valley Hail and Tornadoes,severe,2001-04-06,2001-04-11,5508700000.0,AR CO IA IL IN KS KY MI MN MO NE OH OK PA TX WI
+79,North Central Severe Weather,severe,2001-04-30,2001-05-01,1194300000.0,IA MN NE WI
+80,Tropical Storm Allison,hurricane,2001-06-05,2001-06-17,15084000000.0,FL LA MS NJ PA TX
+81,Severe Storms and Tornadoes,severe,2002-04-27,2002-04-28,3685000000.0,AR GA IL IN KS KY MD MO MS NC NY OH PA TN TX VA WV
+82,Hurricane Lili,hurricane,2002-08-01,2002-08-05,1932900000.0,LA MS
+83,Tropical Storm Isidore,hurricane,2002-09-25,2002-09-27,2001000000.0,AL FL LA MS
+84,Eastern Tornadoes and Severe Storms,severe,2002-11-09,2002-11-11,1252800000.0,AL GA KY MS OH PA TN
+85,Severe Storms/Hail,severe,2003-04-04,2003-04-07,3451000000.0,AL IL IN LA MI MO MS NY TN TX
+86,Severe Storms/Tornadoes,severe,2003-05-03,2003-05-10,7100900000.0,AL AR CO GA IA IL IN KS KY MO MS NC NE OH OK SC SD TN
+87,Midwest/Plains Severe Weather,severe,2003-07-04,2003-07-09,1476000000.0,IA IL IN MI MN OH VA WV
+88,Southern Derecho and Eastern Severe Weather,severe,2003-07-21,2003-07-23,1734200000.0,AL AR FL GA IL IN KY MI MS NY OH PA SC TN
+89,Hurricane Isabel,hurricane,2003-09-18,2003-09-19,9322900000.0,DE MD NC NJ NY PA VA WV
+90,"Severe Storms, Hail, Tornadoes",severe,2004-05-21,2004-05-27,1693300000.0,IA IL IN KY MI MO NC NE NY OH OK WI
+91,Colorado Hail Storms,severe,2004-06-08,2004-06-09,1153700000.0,CO
+92,Hurricane Charley,hurricane,2004-08-13,2004-08-14,26719200000.0,FL NC SC
+93,Hurricane Frances,hurricane,2004-09-03,2004-09-09,16268000000.0,FL GA NC NY SC
+94,Hurricane Ivan,hurricane,2004-09-12,2004-09-21,34031000000.0,AL DE FL GA KY LA MD MS NC NJ NY OH PA TN VA WV
+95,Hurricane Jeanne,hurricane,2004-09-15,2004-09-29,12444500000.0,DE FL GA MD NC NJ NY PA SC VA
+96,Southeast Severe Weather,severe,2005-03-24,2005-03-27,1410000000.0,AL FL GA MS NC TX VA
+97,Hurricane Dennis,hurricane,2005-07-09,2005-07-11,4041900000.0,AL FL GA MS
+98,Hurricane Katrina,hurricane,2005-08-25,2005-08-30,201297500000.0,AL FL GA KY LA MS TN
+99,Hurricane Rita,hurricane,2005-09-20,2005-09-24,29415200000.0,AL AR FL LA MS TX
+100,Hurricane Wilma,hurricane,2005-10-24,2005-10-24,30020000000.0,FL
+101,Severe Storms and Tornadoes,severe,2006-03-08,2006-03-13,2113300000.0000002,AL AR IL IN KS KY MO MS OK TN TX
+102,Midwest/Southeast Tornadoes,severe,2006-04-06,2006-04-08,2518200000.0,AL GA IN KS KY NE OH TN
+103,Midwest Tornadoes,severe,2006-04-13,2006-04-16,3804900000.0,IA IL IN WI
+104,Northeast Flooding,flood,2006-06-25,2006-06-28,2373700000.0,DE MD NJ NY PA VA
+105,North Central Severe Weather and Tornadoes,severe,2006-08-23,2006-08-24,1176600000.0,IL IN MN WI
+106,Central Severe Weather,severe,2006-10-02,2006-10-05,1371300000.0,IL IN MI MN OH WI
+107,California Freeze,winter,2007-01-11,2007-01-17,2184000000.0,CA
+108,Spring Freeze,winter,2007-04-04,2007-04-10,3188500000.0,AL AR GA IA IL IN KS KY MO MS NC NE OH OK SC TN VA WV
+109,East/South Severe Weather and Flooding,severe,2007-04-13,2007-04-17,3836900000.0,CT DE GA LA MA MD ME MS NC NH NJ NY PA RI SC TX VA VT
+110,"Western, Central and Northeast Severe Weather",severe,2008-01-04,2008-01-09,1473000000.0,AR CA IL IN KS MI MO NY OH OK OR WA WI
+111,Southeast Tornadoes and Severe Weather,severe,2008-02-05,2008-02-06,1805300000.0,AL AR IN KY MS OH TN TX
+112,Southeast Tornadoes,severe,2008-03-14,2008-03-15,1673900000.0,GA SC
+113,Midwest Flooding,flood,2008-04-01,2008-06-30,14937800000.0,IA IL IN KS MI MN MO NE OK WI
+114,Southern Severe Weather,severe,2008-04-09,2008-04-11,1528300000.0,AR OK TX
+115,Midwest Tornadoes and Severe Weather,severe,2008-05-22,2008-05-27,4423100000.0,CO IA IL IN KS MN NE OK WY
+116,Midwest/Mid-Atlantic Severe Weather,severe,2008-06-06,2008-06-12,2355700000.0,CT IA IL IN KS MI MN MO NE NJ NY OK PA WI
+117,Hurricane Dolly,hurricane,2008-07-23,2008-07-25,1812200000.0,NM TX
+118,Hurricane Gustav,hurricane,2008-08-31,2008-09-03,8635700000.0,AL AR LA MS
+119,Hurricane Ike,hurricane,2008-09-12,2008-09-14,43198400000.0,AL AR IL IN KY LA MO OH PA TX
+120,Southeast/Ohio Valley Severe Weather,severe,2009-02-10,2009-02-11,2592900000.0,KY MD OH OK PA TN TX VA WV
+121,Midwest/Southeast Tornadoes,severe,2009-03-25,2009-03-28,2427900000.0,AL GA IA KS KY LA MS NE OK TN TX
+122,South/Southeast Severe Weather and Tornadoes,severe,2009-04-09,2009-04-10,2116400000.0,AL AR GA KY MO SC TN
+123,Central Derecho and Tornadoes,severe,2009-05-07,2009-05-09,1274200000.0,IL KS KY MO TN TX
+124,"Midwest, South and East Severe Weather",severe,2009-06-09,2009-06-12,1939000000.0,AL AR KS KY MO MS NC NE OK PA SC TN TX
+125,Colorado Hail Storm,severe,2009-07-20,2009-07-20,1470000000.0,CO
+126,Georgia Flooding,flood,2009-09-19,2009-09-22,1311800000.0,GA
+127,Northeast Winter Storm,winter,2010-02-09,2010-02-11,1192800000.0,DE MD NC NJ PA VA WV
+128,Northeast Flooding,flood,2010-03-01,2010-03-31,2692600000.0,CT MA NJ NY PA RI
+129,East/South Flooding and Severe Weather,flood,2010-04-30,2010-05-02,3308800000.0,AR GA KY TN
+130,"Oklahoma, Kansas, and Texas Tornadoes and Severe Weather",severe,2010-05-10,2010-05-12,4834000000.0,IL KS MD OK PA TX
+131,Rockies/Central/East Severe Weather,severe,2010-06-10,2010-06-15,1306700000.0,CO GA IL IN KS NC NM OK SC
+132,Midwest/Northeast Severe Storms and Flooding,severe,2010-07-20,2010-07-23,1375100000.0,IA IL MD NY PA WI
+133,Arizona Severe Weather,severe,2010-10-05,2010-10-06,5472000000.0,AZ
+134,Groundhog Day Blizzard,winter,2011-02-01,2011-02-03,2565700000.0,CT IL IN MA NY OH OK PA RI TX
+135,Mississippi River flooding,flood,2011-04-01,2011-05-31,4270100000.0000005,AR IA LA MO MS TN
+136,Midwest/Southeast Tornadoes and Derecho,severe,2011-04-04,2011-04-05,3885300000.0,GA IA IL KS KY MO NC SC TN WI
+137,Southeast/Midwest Tornadoes,severe,2011-04-08,2011-04-11,3051000000.0,AL IA KS NC OK SC TN TX WI
+138,Midwest/Southeast Tornadoes,severe,2011-04-14,2011-04-16,2882900000.0,AL AR GA MS NC OK PA SC TX VA
+139,Ohio Valley Derecho and Southern Tornadoes,severe,2011-04-19,2011-04-20,1452800000.0,AR IL IN KY MO OH TN TX
+140,Southeast/Ohio Valley/Midwest Tornadoes,severe,2011-04-25,2011-04-28,14310700000.0,AL AR GA IL KY LA MO MS OH OK TN TX VA
+141,Missouri River flooding,flood,2011-05-01,2011-06-30,2863300000.0,IA KS MO MT ND NE SD
+142,Midwest/Southeast Tornadoes,severe,2011-05-22,2011-05-27,12735600000.0,AR GA IL IN KS KY MN MO OH OK PA TN TX VA WI
+143,Midwest/Southeast Tornadoes and Severe Weather,severe,2011-06-18,2011-06-22,2152300000.0,GA IL IN KS MI MO NC NE OK SC TN TX
+144,North Central Severe Weather,severe,2011-07-01,2011-07-01,1243200000.0,IL MN WI
+145,Rockies and Midwest Derecho,severe,2011-07-10,2011-07-11,1729100000.0,CO IA IL MI MN OH WY
+146,Midwest/Southeast Severe Weather,severe,2011-08-17,2011-08-18,1600400000.0,IA KS MO NE SD
+147,Hurricane Irene,hurricane,2011-08-26,2011-08-28,18756700000.0,CT MA MD NC NH NJ NY RI VA VT
+148,Tropical Storm Lee,hurricane,2011-09-01,2011-09-05,3492400000.0,AL CT GA LA MD MS NJ NY PA TN VA
+149,Northeastern Winter Storm,winter,2011-10-29,2011-10-30,1285800000.0,CT MA NH NJ NY PA
+150,Southeast/Ohio Valley Tornadoes,severe,2012-03-02,2012-03-03,4317900000.0,AL GA IN KY OH TN
+151,Texas Tornadoes,severe,2012-04-02,2012-04-03,1390900000.0,TX
+152,Midwest Tornadoes,severe,2012-04-13,2012-04-14,1539400000.0,IA KS NE OK
+153,Midwest/Ohio Valley Severe Weather,severe,2012-04-28,2012-05-01,4488600000.0,IL IN KY MO TX
+154,Southern Plains/Midwest/Northeast Severe Weather,severe,2012-05-25,2012-05-30,3156100000.0,KS MN NY OK PA TX
+155,Rockies/Southwest Severe Weather,severe,2012-06-06,2012-06-12,3585000000.0,CO NM TX
+156,Plains/East/Northeast Derecho,severe,2012-06-29,2012-07-02,3986000000.0,IL IN KY MD NC NJ OH SC VA WV
+157,Hurricane Isaac,hurricane,2012-08-26,2012-08-31,3786100000.0,AL FL LA MS
+158,Hurricane Sandy,hurricane,2012-10-30,2012-10-31,88453900000.0,CT DE MA MD NC NH NJ NY OH PA RI VA WV
+159,Southern Severe Weather,severe,2013-02-24,2013-02-25,1253900000.0,LA OK TX
+160,Southeast Severe Weather,severe,2013-03-18,2013-03-18,2747200000.0,AL GA MS TN
+161,Midwest/Plains Severe Weather,severe,2013-04-07,2013-04-11,1963800000.0,IN KS MO NE
+162,Illinois Flooding and Severe Weather,flood,2013-04-16,2013-04-19,1464700000.0,IL IN MO
+163,Midwest/Plains/East Tornadoes,severe,2013-05-18,2013-05-22,3240500000.0,GA IA IL KS MO NY OK TX
+164,Midwest/Plains/Northeast Tornadoes,severe,2013-05-27,2013-05-31,2448400000.0,IL IN KS MO NY OK TX
+165,Midwest Severe Weather,severe,2013-08-06,2013-08-07,1406700000.0,MN WI
+166,Colorado Flooding,flood,2013-09-10,2013-09-16,2036500000.0,CO
+167,Ohio Valley Tornadoes,severe,2013-11-17,2013-11-17,1472200000.0,IL IN KY MI MO OH
+168,Midwest/Southeast/Northeast Winter Storm,winter,2014-01-05,2014-01-08,2933400000.0,AL GA IL IN KY MD MI MO MS NC NJ NY OH PA SC TN VA
+169,Plains Severe Weather,severe,2014-04-02,2014-04-03,1908100000.0,IL KS MO TX
+170,Central Severe Weather,severe,2014-04-12,2014-04-13,1221100000.0,IA IL MI TX WI
+171,Midwest/Southeast/Northeast Tornadoes and Flooding,severe,2014-04-27,2014-05-01,2309200000.0,AL AR DE FL GA KS MD MO MS NC NJ NY PA TN VA
+172,Center Severe Weather,severe,2014-05-10,2014-05-14,1134500000.0,IL IN KS MO NE OH TX WV
+173,Rockies/Midwest/Eastern Severe Weather,severe,2014-05-18,2014-05-23,4938600000.0,CO DE IA IL IN MT NY OH PA SC VA
+174,Rockies/Central Plains Severe Weather,severe,2014-06-03,2014-06-05,2533400000.0,AR IA KS NE SD WY
+175,Michigan and Northeast Flooding,flood,2014-08-11,2014-08-13,1361900000.0,MD MI NY
+176,Rockies/Plains Severe Weather,severe,2014-09-29,2014-10-02,1862600000.0,CO KS TX
+177,"Central and Eastern Winter storm, Cold Wave",winter,2015-02-14,2015-02-20,3969300000.0,CT DE GA IL KY MA MD ME MI NC NH NJ NY OH PA RI SC TN VA
+178,Midwest/Ohio Valley Severe Weather,severe,2015-04-07,2015-04-09,2069000000.0,AR IA IL IN KS KY MI MO NC OH OK PA TN TX WI WV
+179,South/Southeast Severe Weather,severe,2015-04-18,2015-04-20,1707600000.0,AL AR FL GA KS LA NC OK PA SC TN TX
+180,South and Southeast Severe Weather,severe,2015-04-24,2015-04-25,1255800000.0,AL FL GA KY LA MS TX
+181,Southern Plains Tornadoes,severe,2015-05-06,2015-05-10,1691900000.0,CO IA KS NE OK SD TX
+182,Texas and Oklahoma Flooding and Severe Weather,flood,2015-05-23,2015-05-26,3375600000.0,AR CO GA KS LA OH OK SC TX
+183,Central and Northeast Severe Weather,severe,2015-06-21,2015-06-25,1547100000.0,CO CT IA IL MD MI NJ NY PA SD VA WI
+184,South Carolina and East Coast Flooding,flood,2015-10-01,2015-10-05,2657600000.0,MD NC NJ SC VA
+185,Texas Tornadoes and Midwest Flooding,severe,2015-12-26,2015-12-29,2609300000.0,AR IL KY MO MS NM OK TN TX
+186,Southeast and Eastern Tornadoes,severe,2016-02-22,2016-02-24,1383500000.0,AL CT FL GA IL LA MA MD MI MS NC NJ NY PA SC TX VA
+187,Texas and Louisiana Flooding,flood,2016-03-08,2016-03-12,3052100000.0,LA TX
+188,Southern Severe Weather,severe,2016-03-17,2016-03-18,1609800000.0,LA MS TX
+189,North Texas Hail Storm,severe,2016-03-23,2016-03-24,2746100000.0,OK TX
+190,North/Central Texas Hail Storm,severe,2016-04-10,2016-04-12,4618100000.0,FL TX
+191,Houston Flooding,flood,2016-04-17,2016-04-18,3559100000.0,TX
+192,South/Southeast Tornadoes,severe,2016-04-26,2016-05-02,3160800000.0,AR GA IL IN MD MO NC OK TX VA
+193,Plains Tornadoes and Central Severe Weather,severe,2016-05-08,2016-05-11,2252900000.0,CO IL KS KY MO NE OK TN TX
+194,Rockies/Central Tornadoes and Severe Weather,severe,2016-05-21,2016-05-26,1501500000.0,CO KS MO MT TX
+195,West Virginia Flooding and Ohio Valley Tornadoes,flood,2016-06-22,2016-06-24,1288500000.0,IL IN OH VA WV
+196,Rockies and Northeast Severe Weather,severe,2016-07-28,2016-07-30,1920000000.0,CO MD NJ NY PA VA WY
+197,Louisiana Flooding,flood,2016-08-12,2016-08-15,13300000000.0,LA
+198,Hurricane Matthew,hurricane,2016-10-08,2016-10-12,13100000000.0,FL GA NC SC VA
+199,Southern Tornado Outbreak and Western Storms,severe,2017-01-20,2017-01-22,1436500000.0,AL CA FL GA LA MS SC TX
+200,California Flooding,flood,2017-02-08,2017-02-22,1950000000.0,CA
+201,Central/Southeast Tornado Outbreak,severe,2017-02-28,2017-03-01,2347800000.0,AL AR GA IA IL IN KY MD MI MO NC OH SC TN VA WV
+202,Midwest Tornado Outbreak,severe,2017-03-06,2017-03-08,2828800000.0,AR IA IL KS MI MN MO NE NY OH OK WI
+203,Southeast Freeze,winter,2017-03-14,2017-03-16,1300000000.0,AL FL GA KY MS NC SC TN VA
+204,South/Southeast Severe Weather,severe,2017-03-26,2017-03-28,3476600000.0,AL KY MS OK TN TX
+205,Southeast Severe Weather and Tornadoes,severe,2017-04-04,2017-04-06,1259200000.0,AL AR FL GA KY MD MO NC OK SC TN TX VA
+206,South and Southeast Severe Weather,severe,2017-04-20,2017-04-22,1152000000.0,NC OK SC TN TX VA
+207,Missouri and Arkansas Flooding and Central Severe Weather,flood,2017-04-25,2017-05-07,2156700000.0,AL AR IL IN KY LA MO MS OH OK TN TX
+208,Colorado Hail Storm and Central Severe Weather,severe,2017-05-08,2017-05-11,4321500000.0,CO MO NM OK TX
+209,North Central Severe Weather and Tornadoes,severe,2017-05-15,2017-05-18,1214100000.0,IA IL MN NY OK WI
+210,Minnesota Hail Storm and Upper Midwest Severe Weather,severe,2017-06-09,2017-06-11,3031500000.0,MN WI
+211,Midwest Severe Weather,severe,2017-06-12,2017-06-16,1946700000.0,IA IL KS MO NE NY PA TX VA WY
+212,Midwest Severe Weather,severe,2017-06-27,2017-06-29,1838300000.0,IA IL NE
+213,Hurricane Harvey,hurricane,2017-08-25,2017-08-31,160000000000.0,AL LA MS NC TN TX
+214,Hurricane Irma,hurricane,2017-09-06,2017-09-12,64000000000.0,AL FL GA NC SC
+215,Hurricane Maria,hurricane,2017-09-19,2017-09-21,115200000000.0,
+216,Central and Eastern Winter Storm,winter,2018-01-03,2018-01-05,1324600000.0,CT GA MA MD ME NC NH NJ NY PA RI SC TN VA
+217,Northeast Winter Storm,winter,2018-03-01,2018-03-03,2786400000.0,CT DE MA MD NC NJ NY PA RI VA
+218,Southeastern Tornadoes and Severe Weather,severe,2018-03-18,2018-03-21,1844100000.0,AL FL GA LA SC TX
+219,Southern and Eastern Tornadoes and Severe Weather,severe,2018-04-13,2018-04-16,1660700000.0,AL AR FL GA LA MD MI MS NC NJ NY PA SC TX VA
+220,Central and Northeast Severe Weather,severe,2018-05-01,2018-05-04,1751300000.0,CO IA IL IN KS MI MO NE NM NY OH OK PA TX VT WI
+221,Central and Eastern Severe Weather,severe,2018-05-13,2018-05-15,1726200000.0,CO CT IA IL IN KS MA MD MO NJ NY OH OK PA TX VA WV
+222,Texas Hail Storm,severe,2018-06-06,2018-06-06,1625000000.0,TX
+223,Colorado Hail Storm,severe,2018-06-13,2018-06-13,1193800000.0,CO
+224,Colorado Hail Storm,severe,2018-06-18,2018-06-19,2778800000.0,CO UT
+225,Central and Eastern Tornadoes and Severe Weather,severe,2018-07-19,2018-07-22,1981600000.0,AL AR GA IA IL IN KS KY MD MO NC PA SC TN VA
+226,Mountain West Severe Weather,severe,2018-07-26,2018-07-29,1063800000.0,CO MT WY
+227,Rockies and Plains Hail Storms,severe,2018-08-06,2018-08-07,1281400000.0,CO NE WY
+228,Hurricane Florence,hurricane,2018-09-13,2018-09-16,30000000000.0,GA NC SC VA
+229,Hurricane Michael,hurricane,2018-10-10,2018-10-11,31218800000.0,AL FL GA MD NC SC VA
+230,"Southeast, Ohio Valley and Northeast Severe Weather",severe,2019-02-23,2019-02-25,1547200000.0,AL CT IL IN MA MD MS NJ NY OH PA TN VA WV
+231,Missouri River and North Central Flooding,flood,2019-03-14,2019-03-31,13408900000.0,IA MI MN MO ND NE SD WI
+232,"Mississippi River, Midwest and Southern Flooding",flood,2019-03-15,2019-07-31,7649600000.0,AR IA IL IN KS KY LA MO MS NE OH OK TN TX
+233,Texas Hail Storm,severe,2019-03-22,2019-03-24,1903400000.0,OK TX
+234,Southern and Eastern Tornadoes and Severe Weather,severe,2019-04-13,2019-04-14,1552500000.0,AL GA LA MS NC OH PA TX
+235,South and Southeast Severe Weather,severe,2019-05-07,2019-05-13,1862400000.0,AL AR KS LA MS NC OK TX
+236,Central Severe Weather,severe,2019-05-16,2019-05-18,1196900000.0,IA IL IN TX
+237,Arkansas River Flooding,flood,2019-05-20,2019-06-14,3720800000.0,AR KS OK
+238,"Rockies, Central and Northeast Tornadoes and Severe Weather",severe,2019-05-26,2019-05-29,5655600000.0,CO IA IL IN KS MO NE NJ OH OK PA WY
+239,Colorado Hail Storms,severe,2019-07-04,2019-07-05,1239800000.0,CO
+240,Hurricane Dorian,hurricane,2019-08-28,2019-09-06,1980300000.0,FL GA NC SC VA
+241,Tropical Storm Imelda,hurricane,2019-09-17,2019-09-21,6150000000.0,LA TX
+242,Texas Tornadoes and Central Severe Weather,severe,2019-10-20,2019-10-20,2113100000.0,AR LA MO OK TN TX
+243,Southeast Tornadoes and Northern Storms and Flooding,severe,2020-01-10,2020-01-12,1401800000.0,AL AR GA IL IN KY LA MI MO MS NC NY OH SC TN TX VA WI
+244,"South, East and Northeast Severe Weather",severe,2020-02-05,2020-02-07,1532200000.0,AL FL GA LA MA MD MS NC NJ NY PA RI SC TN VA
+245,Tennessee Tornadoes and Southeast Severe Weather,severe,2020-03-02,2020-03-04,2850000000.0,AL KY MO MS TN
+246,Midwest and Ohio Valley Severe Weather,severe,2020-03-27,2020-03-28,3120900000.0,AR IL IN KS KY MO OH OK PA TN TX WV
+247,North Central and Ohio Valley Hail Storms and Severe Weather,severe,2020-04-07,2020-04-08,3543900000.0,AR IA IL IN KY MD MI NC OH PA TN VA WI WV
+248,Southeast and Eastern Tornado Outbreak,severe,2020-04-12,2020-04-13,4236200000.0,AL AR CT DE FL GA KS LA MA MD MS NC NE NJ NY OK PA RI SC TN TX VA WV
+249,Southern Severe Weather,severe,2020-04-21,2020-04-23,1660600000.0,AL FL GA LA MS OK TX VA
+250,"Central, Southern and Eastern Severe Weather",severe,2020-04-27,2020-04-30,1263300000.0,AR DE LA MD MO NJ OK PA TX VA
+251,Central and Eastern Severe Weather,severe,2020-05-03,2020-05-05,2598900000.0,AR KS MO SC TN
+252,"South, Central and Eastern Severe Weather",severe,2020-05-20,2020-05-23,1948600000.0,AL AR FL GA IL IN NC OK SC TN TX
+253,South Texas Hail Storms,severe,2020-05-27,2020-05-27,1722000000.0,TX
+254,Central Severe Weather,severe,2020-07-10,2020-07-11,1459100000.0,IA IL IN KS MN NE OK SD
+255,Hurricane Hanna,hurricane,2020-07-25,2020-07-26,1300800000.0,TX
+256,Hurricane Isaias,hurricane,2020-08-03,2020-08-04,5756100000.0,CT DE FL GA MA MD NC NJ NY PA RI SC VA
+257,Central Severe Weather - Derecho,severe,2020-08-10,2020-08-10,13452900000.0,IA IL IN MI MN MO NE OH SD WI
+258,Hurricane Laura,hurricane,2020-08-27,2020-08-28,28090300000.0,AR LA MS TN TX
+259,Hurricane Sally,hurricane,2020-09-15,2020-09-17,8801500000.0,AL FL GA LA MS SC
+260,Hurricane Delta,hurricane,2020-10-09,2020-10-11,3469300000.0,AL GA LA MS NC SC TX
+261,Hurricane Zeta,hurricane,2020-10-28,2020-10-29,5266000000.0,AL GA LA MS NC SC
+262,Tropical Storm Eta,hurricane,2020-11-08,2020-11-12,1766700000.0,FL GA NC SC VA
+263,California Flooding and Severe Weather,flood,2021-01-24,2021-01-29,1325000000.0,AZ CA
+264,"Northwest, Central, Eastern Winter Storm and Cold Wave",winter,2021-02-10,2021-02-19,27223200000.0,AR CO IL KY LA MO MS NC NV NY OK OR TN TX VA WA
+265,Southeast Tornadoes and Severe Weather,severe,2021-03-24,2021-03-25,1995800000.0,AL GA KY MS NJ NY OH PA TN TX
+266,Eastern Severe Weather,severe,2021-03-27,2021-03-28,1601900000.0,AL AR GA IL IN MD MO MS NC NJ PA SC TN TX VA
+267,Texas Hail Storms,severe,2021-04-12,2021-04-15,1755300000.0,TX
+268,Texas and Oklahoma Severe Weather,severe,2021-04-27,2021-04-28,3747400000.0,OK TX
+269,Southern Tornadoes and Southeast Severe Weather,severe,2021-05-02,2021-05-04,1479100000.0,AL AR GA LA MS NC OK SC TN TX VA
+270,Louisiana Flooding,flood,2021-05-17,2021-05-18,1569600000.0,LA TX
+271,Ohio Valley Hail Storms,severe,2021-06-17,2021-06-18,1980100000.0,IA IL IN MI MN MO OH WI
+272,Central Severe Storms,severe,2021-06-24,2021-06-26,1453600000.0,CO IL IN KS MI MO OH TX VA WI
+273,Tropical Storm Elsa,hurricane,2021-07-07,2021-07-09,1407100000.0,CT FL GA MA MD NC NJ NY PA RI SC VA
+274,Central Severe Storms,severe,2021-07-08,2021-07-11,1252800000.0,IA MO ND NE NM SD TX
+275,North Central Severe Weather,severe,2021-08-10,2021-08-13,1489500000.0,IL IN KS MD MI MO OH PA TX VA WI
+276,Tropical Storm Fred,hurricane,2021-08-16,2021-08-18,1481300000.0,AL CT FL GA MA MD NC NY PA SC TN VA
+277,Hurricane Ida,hurricane,2021-08-29,2021-09-01,84608100000.0,AL AR CT DE FL GA KY LA MA MD MS NC NJ NY PA RI TN VA WV
+278,Hurricane Nicholas,hurricane,2021-09-14,2021-09-18,1168500000.0,AL FL LA TX
+279,"Southeast, Central Tornado Outbreak",severe,2021-12-10,2021-12-10,4463100000.0,AR IL IN KY MI MO NY OH TN TX
+280,Midwest Derecho and Tornado Outbreak,severe,2021-12-15,2021-12-15,2031500000.0,CO IA IL KS MI MN MO NE WI
+281,Texas Hail Storms,severe,2022-02-21,2022-02-22,1118900000.0,TX
+282,Southern Tornado Outbreak,severe,2022-03-30,2022-03-30,1381600000.0,AL AR FL GA IL IN KY LA MD MO MS NC OH PA TN TX VA
+283,Southeast Tornado Outbreak,severe,2022-04-04,2022-04-06,1544800000.0,AL AR FL GA LA MD MS NC NJ NY OK PA SC TX VA
+284,Southern Severe Weather,severe,2022-04-11,2022-04-13,2915700000.0,AR CO IA IL IN KS KY LA MN MO MS NE OH OK TN TX WI
+285,Southern and Central Severe Weather,severe,2022-05-01,2022-05-03,1230100000.0,NM OH OK PA TX
+286,North Central Hail Storms,severe,2022-05-09,2022-05-09,2354400000.0,MN WI
+287,North Central Severe Weather,severe,2022-05-11,2022-05-12,2949600000.0,MN NE SD WI
+288,North Central Hail Storms,severe,2022-05-19,2022-05-19,2625400000.0,MI MN NJ OH PA TX WI
+289,Central Severe Weather,severe,2022-06-07,2022-06-08,2044800000.0,CO IA KS MO NE OH OK TX
+290,Central Derecho,severe,2022-06-13,2022-06-13,3418600000.0,GA IL IN KS NC NE NY OH SC SD VA WI
+291,North Central and Eastern Severe Weather,severe,2022-07-22,2022-07-24,1433800000.0,IL IN MD MI MN NC ND NY OH PA VA WI
+292,Kentucky and Missouri Flooding,flood,2022-07-26,2022-07-28,1567600000.0,KY MO
+293,Hurricane Fiona,hurricane,2022-09-17,2022-09-18,2685700000.0,
+294,Hurricane Ian,hurricane,2022-09-28,2022-09-30,119626000000.0,FL GA NC SC VA
+295,Hurricane Nicole,hurricane,2022-11-10,2022-11-11,1081200000.0,FL GA SC
+296,Central and Eastern Winter Storm and Cold Wave,winter,2022-12-21,2022-12-26,8951700000.0,AL AR CO CT DE GA IA IL IN KS KY LA MA MD ME MI MN MO MS NC NE NH NJ NY OH OK OR PA RI SC TN TX VA VT WA WI WV
+297,California Flooding,flood,2022-12-26,2023-03-19,4725000000.0,CA
+298,Northeastern Winter Storm/Cold Wave,winter,2023-02-02,2023-02-05,1838800000.0,CT MA ME NH NJ NY PA RI VT
+299,Southern and Eastern Severe Weather,severe,2023-03-02,2023-03-03,6170000000.0,AL GA IN KY MS NC OH OK PA TN TX VA
+300,Southern and Eastern Severe Weather,severe,2023-03-24,2023-03-26,2956000000.0,AL GA LA MO MS NY OH PA TN TX WV
+301,Central Tornado Outbreak and Eastern Severe Weather,severe,2023-03-31,2023-04-01,5909800000.0,AR GA IA IL IN KS KY MD MN MO NC NJ NY OH OK PA TN TX VA
+302,Central and Eastern Severe Weather,severe,2023-04-04,2023-04-06,2956100000.0,IA IL IN KS KY MD MI MO OH PA TN TX VA WI
+303,Fort Lauderdale Flash Flood,flood,2023-04-12,2023-04-13,1144000000.0,FL
+304,Central and Southern Severe Weather,severe,2023-04-15,2023-04-15,1401900000.0,AR FL IL LA MO TX
+305,Central Severe Weather,severe,2023-04-19,2023-04-20,3108300000.0,IA IL KS MN MO NE OK TX WI
+306,Southern Severe Weather,severe,2023-04-25,2023-04-27,1372800000.0,FL GA TX
+307,Central Severe Weather,severe,2023-05-06,2023-05-08,2222500000.0,IA IL IN KY MO TN TX
+308,Central and Eastern Tornadoes and Hail Storms,severe,2023-05-10,2023-05-12,3563000000.0,CO GA KS MO NC ND OK SC TX VA
+309,Texas Hail Storms,severe,2023-05-18,2023-05-19,1690000000.0,TX
+310,Typhoon Mawar,hurricane,2023-05-24,2023-05-25,4420000000.0,
+311,Southern Severe Weather,severe,2023-06-11,2023-06-14,4193200000.0,AL AR CO FL GA KY LA MS OK SC TN TX
+312,Central and Southern Severe Weather,severe,2023-06-15,2023-06-18,3918700000.0,AL AR FL GA LA MS OK TX
+313,Rockies Hail Storms and Central and Eastern Severe Weather,severe,2023-06-21,2023-06-26,5453900000.0,AR CO GA IA IN KY MD MI NC NE NJ NY PA TN TX VA WY
+314,Central Severe Weather,severe,2023-06-28,2023-07-02,1976800000.0,CO GA IA IL IN KY MO NE TN TX WY
+315,Northeastern Flooding and North Central Severe Weather,flood,2023-07-09,2023-07-15,2230400000.0,IA IL MA MN NH NY OH PA VT WI
+316,North Central and Southeastern Severe Weather,severe,2023-07-19,2023-07-21,1887000000.0,AL GA MI MN OH PA TN WI
+317,North Central and Eastern Severe Weather,severe,2023-07-28,2023-07-29,1526600000.0,IL IN KS MD MN MO NE OH PA VA WI
+318,Northeastern and Eastern Severe Weather,severe,2023-08-05,2023-08-08,1680200000.0,AL CO DE FL GA KS MA MD NC NJ NY PA SC TN VA
+319,Minnesota Hail Storms,severe,2023-08-11,2023-08-11,1828300000.0,MN
+320,Hurricane Idalia,hurricane,2023-08-29,2023-08-31,3559700000.0,FL GA NC SC
+321,Southern Hail Storms,severe,2023-09-23,2023-09-24,1694500000.0,MO OK TX
+322,East Coast Storm and Flooding,flood,2023-12-16,2023-12-18,1314400000.0,CT DE FL GA MA MD ME NC NH NJ NY PA RI SC VA
+323,Southern Tornado Outbreak and East Coast Storm,severe,2024-01-08,2024-01-10,2780200000.0,AL CT DE FL GA LA MA MD ME MS NC NJ NY OH PA RI SC TN TX VA VT
+324,Northwest Winter Storm,winter,2024-01-12,2024-01-14,1723800000.0,OR WA
+325,"Central, Southern, Northeastern Winter Storm and Cold Wave",winter,2024-01-14,2024-01-18,1948300000.0,AR CO GA IL KS MD MI MO MS NJ NY PA TN TX VA WI
+326,Southern Severe Weather,severe,2024-02-10,2024-02-12,1072000000.0,AL FL GA LA NC TX
+327,Central and Eastern Severe Weather,severe,2024-02-27,2024-02-28,1534000000.0,GA IL KY MA MI NJ NY OH PA
+328,Central and Southern Severe Weather,severe,2024-03-12,2024-03-14,6151600000.0,AR IL IN KS KY MO OH OK TX
+329,Central Tornado Outbreak and Eastern Severe Weather,severe,2024-04-01,2024-04-03,2465500000.0,FL GA IL IN KY MA MD MO NC NJ NY OH PA TX VA WV
+330,Southern and Eastern Severe Weather,severe,2024-04-08,2024-04-11,2725100000.0,AL CO FL GA IN LA MS NC NJ NY PA SC TN TX VA
+331,Central and Southern Tornado Outbreak,severe,2024-04-26,2024-04-28,1697800000.0,IA IL KS LA MO NE OK TX
+332,"Central, Southern, Southeastern Tornado Outbreak",severe,2024-05-06,2024-05-09,6571000000.0,AL AR CO FL GA IL IN KS KY MI MO MS NC OH OK SC TN TX WI
+333,Southern Severe Weather,severe,2024-05-11,2024-05-13,1124000000.0,FL LA TX
+334,Southern Derecho,severe,2024-05-16,2024-05-17,1551000000.0,AL FL GA LA TX
+335,"Central, Southern, Eastern Severe Weather",severe,2024-05-18,2024-05-22,4907800000.0,AR CO IA IL KS KY LA MD MN MO NE NJ NY OH OK PA TN TX VA WI
+336,Central Tornado Outbreak,severe,2024-05-25,2024-05-26,3466400000.0,AR IL KS KY MO OK TN TX VA
+337,Texas Hail Storms,severe,2024-05-27,2024-05-28,2348300000.0,TX
+338,Colorado Hail Storms and Southern Severe Weather,severe,2024-05-31,2024-06-01,3012800000.0,CO TX
+339,Central and Eastern Severe Weather,severe,2024-06-12,2024-06-14,1228000000.0,IA KS MI MN NE OH PA SD TX
+340,Upper Midwest Flooding,flood,2024-06-16,2024-06-23,1113000000.0,IA IL MI MN SD WI
+341,Central and Northeast Severe Weather,severe,2024-06-24,2024-06-26,1704000000.0,CT IA IL IN MD MI NE NJ NY OK PA SD TX
+342,Hurricane Beryl,hurricane,2024-07-08,2024-07-08,7219000000.0,IL IN LA MI MO NY OH PA TX
+343,Central and Eastern Tornado Outbreak and Severe Weather,severe,2024-07-13,2024-07-16,2435000000.0,GA IA IL IN MD MI MN MO MT NC NJ NY OH PA SC TX VA WI
+344,Hurricane Debby,hurricane,2024-08-05,2024-08-09,2476000000.0,FL GA MD NC NJ NY OH PA SC VA
+345,Hurricane Francine,hurricane,2024-09-11,2024-09-12,1291000000.0,AL FL GA LA MS TX
+346,Hurricane Helene,hurricane,2024-09-24,2024-09-29,78721000000.0,AL FL GA IN KY NC OH SC TN VA WV
+347,Hurricane Milton,hurricane,2024-10-09,2024-10-10,34250000000.0,FL
+348,Southeastern Severe Storms,severe,2025-02-15,2025-02-16,1516587677.7251184,AL GA KY MS TN
+349,Southern Severe Storms,severe,2025-03-03,2025-03-05,1421800947.8672986,AL AR LA MS OK TN TX
+350,Southern Hail Storms,severe,2025-03-07,2025-03-08,1137440758.293839,LA MS TX
+351,Central Tornado Outbreak,severe,2025-03-14,2025-03-16,10710900473.93365,AL AR DC DE FL GA IL IN KY LA MD MO MS NC OH PA SC TN VA WV
+352,Texas Hail Storms and Flooding,severe,2025-03-25,2025-03-28,1137440758.293839,TX
+353,North Central Tornado Outbreak,severe,2025-03-29,2025-03-31,1895734597.156398,AL AR IL IN KY MI MO MS OH TN
+354,Central Tornado Outbreak and Flooding,severe,2025-04-01,2025-04-07,4265402843.601896,AR IL IN KY LA MI MO MS OH OK TN TX WV
+355,North Central Tornado Outbreak and Severe Storms,severe,2025-04-17,2025-04-20,2274881516.587678,AR IA IL KS MO NE OK TX
+356,Central Severe Storms and Northeastern Derecho,severe,2025-04-27,2025-04-30,1232227488.1516588,AR IA IL IN KY LA MI MN MO MS NY OH OK PA TX WI WV
+357,Eastern Severe Storms,severe,2025-05-01,2025-05-03,1800947867.2985783,AL CT DC DE FL GA KY MA MD ME MS NC NH NJ NY OK PA RI SC TN TX VA VT WV
+358,Southeastern Hail Storms,severe,2025-05-05,2025-05-08,1042654028.436019,AL GA IA KS KY LA MN MS ND NE SC SD TN TX WI
+359,North Central and Eastern Tornado Outbreak and Severe Storms,severe,2025-05-15,2025-05-17,6161137440.758294,DC DE IA IL IN KY MD MI MN MO NY OH PA TN VA WI WV
+360,Central and Southeastern Tornado Outbreak and Severe Storms,severe,2025-05-18,2025-05-20,2559241706.1611376,AL AR CO FL GA KS KY LA MO MS NC NE OK SC TN TX
+361,Southern Severe Storms,severe,2025-05-22,2025-05-26,1137440758.293839,LA MS OK TX
+362,Texas Hail Storms,severe,2025-06-01,2025-06-01,1042654028.436019,TX
+363,Southeastern and Central Severe Storms,severe,2025-06-05,2025-06-07,2274881516.587678,AL AR FL GA MS NC OK SC TN TX
+364,North Central and Northeast Severe Storms,severe,2025-06-15,2025-06-19,2748815165.876777,CT IA IL IN KS MA ME MI MN MO ND NE NH NJ NY OH PA RI SD VT WI
+365,North Central and Eastern Severe Storms,severe,2025-06-27,2025-07-03,1042654028.436019,CT DC DE IA IL IN MD MN NJ OH PA VA WI WV
+366,Central Severe Storms,severe,2025-07-08,2025-07-13,1042654028.436019,IA IL KS ND NE OK SD TX
+367,Colorado Hail and North Central Severe Storms,severe,2025-08-07,2025-08-11,1800947867.2985783,CO IA KS MN ND NE OK SD TX
+368,North Central and Central Severe Storms,severe,2025-08-14,2025-08-20,1137440758.293839,IA IL KS MN NE OK SD TX WI
+369,Florida Freeze,winter,2026-01-23,2026-02-05,3033175355.450237,FL
+370,Central and Eastern Winter Storm,winter,2026-01-23,2026-01-26,4265402843.601896,AL AR CT DC DE FL GA IL IN KS KY LA MA MD ME MO MS NC NH NJ NY OH OK PA RI SC TN TX VA VT WI WV
+371,Northeast Winter Storm and Cold Wave,winter,2026-02-09,2026-02-12,1137440758.293839,CT IL IN MA ME MI NH NJ NY OH PA RI VT WI
+372,Hawaiian Flooding and Storms,flood,2026-03-09,2026-03-23,947867298.578199,HI
+373,Central and Southeastern Tornado Outbreak and Severe Storms,severe,2026-03-10,2026-03-12,3981042654.028436,AL AR FL GA IL IN KY LA MO MS NC OK SC TN TX
+374,North Central and Northeast Synoptic Wind Event,severe,2026-03-13,2026-03-14,1800947867.2985783,IL IN MI NY OH PA WI
+375,Central and Eastern Tornado Outbreak and Severe Storms,severe,2026-03-15,2026-03-16,1800947867.2985783,AL AR DC DE GA IA IL IN KS KY MD MN MO MS ND NE OH PA SC SD TN VA WI WV
+376,North Central and Central Severe Storms,severe,2026-04-13,2026-04-16,5213270142.180095,IA IL IN KS MI MN MO ND NE OH OK SD TX WI
+377,North Central Tornado Outbreak,severe,2026-04-17,2026-04-18,1042654028.436019,IA IL IN KS MI MN MO NE OH OK WI
+378,Central and Southern Severe Storms,severe,2026-04-23,2026-04-29,7393364928.909953,AR IA IL IN KS KY MO MS NE OH OK TN TX
+379,Southern Hail Storms,severe,2026-05-08,2026-05-10,1042654028.436019,OK TX
+380,Central Tornado Outbreak,severe,2026-05-16,2026-05-20,1232227488.1516588,IA IL IN KS MO NE NJ NY OH OK PA
+381,North Central Tornado Outbreak,severe,2026-06-09,2026-06-12,1611374407.5829384,DC DE IA IL IN KS MD MI MN MO NE OH PA VA WI WV
+382,Tropical Storm Arthur,hurricane,2026-06-17,2026-06-19,1042654028.436019,LA TX
+383,Rockies and South Central Severe Storms,severe,2026-06-22,2026-06-26,1042654028.436019,CO IL KS NE OK TX
+384,"North Central, Northeast and Eastern Severe Storms",severe,2026-06-28,2026-07-06,1706161137.4407582,CT DC DE IA IL IN KS MA MD ME MI MN MO ND NE NH NJ NY OH PA RI SD VA VT WI WV
+385,North Central and Eastern Severe Storms,severe,2026-07-24,2026-07-29,1895734597.156398,CT DC DE IA IL IN KS MA MD ME MI MN MO ND NE NH NJ NY OH PA RI SD VA VT WI WV
+386,Midwest Derecho and Severe Storms,severe,2026-08-09,2026-08-12,2843601895.734597,IA IL IN KY MI MN MO OH WI
+387,Northeast and Eastern Severe Storms,severe,2026-09-01,2026-09-06,1042654028.436019,CT DC DE IL IN KY MA MD ME NH NJ NY OH PA RI VA VT WV

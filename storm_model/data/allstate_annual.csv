@@ -1,0 +1,24 @@
+year,cat_losses,premiums,source
+2003,1489,24677,https://sec.gov/Archives/edgar/data/899051/000110465905003748/0001104659-05-003748.txt
+2004,2468,25989,https://www.sec.gov/Archives/edgar/data/899051/000110465906005134/a06-3911_1ex99.htm
+2005,5674,27039,https://www.sec.gov/Archives/edgar/data/899051/000110465906005134/a06-3911_1ex99.htm
+2006,810,27369,https://allstateinvestors.gcs-web.com/static-files/19a88614-9a79-4f03-b893-840e8e1c1989
+2007,1409,27233,http://media.corporate-ir.net/media_files/irol/93/93125/reports2/ALL4Q08ER.pdf
+2008,3342,26967,http://media.corporate-ir.net/media_files/irol/93/93125/reports2/ALL4Q08ER.pdf
+2009,2069,26190,https://insurancenewsnet.com/oarticle/ALLSTATE-CORP-10-K-Managements-Discussion-and-Analysis-of-Financial-Conditi-a-330980
+2010,2207,25960,https://insurancenewsnet.com/oarticle/ALLSTATE-CORP-10-K-Managements-Discussion-and-Analysis-of-Financial-Conditi-a-330980
+2011,3815,25940,https://insurancenewsnet.com/oarticle/ALLSTATE-CORP-10-K-Managements-Discussion-and-Analysis-of-Financial-Conditi-a-330980
+2012,2345,26737,https://sec.gov/Archives/edgar/data/899051/000110465914006771/a14-4982_1ex99d1.htm
+2013,1251,27618,https://sec.gov/Archives/edgar/data/899051/000110465914006771/a14-4982_1ex99d1.htm
+2014,1993,28929,sum of quarters in earnings_preview/data/allstate_quarters.csv
+2015,1719,30309,sum of quarters in earnings_preview/data/allstate_quarters.csv
+2016,2571,30727,sum of quarters in earnings_preview/data/allstate_quarters.csv
+2017,3228,31433,sum of quarters in earnings_preview/data/allstate_quarters.csv
+2018,2855,32950,sum of quarters in earnings_preview/data/allstate_quarters.csv
+2019,2557,34843,sum of quarters in earnings_preview/data/allstate_quarters.csv
+2020,2811,35580,sum of quarters in earnings_preview/data/allstate_quarters.csv
+2021,3339,40454,sum of quarters in earnings_preview/data/allstate_quarters.csv
+2022,3112,43909,sum of quarters in earnings_preview/data/allstate_quarters.csv
+2023,5636,48427,sum of quarters in earnings_preview/data/allstate_quarters.csv
+2024,4964,53866,sum of quarters in earnings_preview/data/allstate_quarters.csv
+2025,4959,57682,sum of quarters in earnings_preview/data/allstate_quarters.csv

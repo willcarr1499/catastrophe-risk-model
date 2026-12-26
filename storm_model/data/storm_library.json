@@ -1,0 +1,12 @@
+{
+ "log_multiplier_other": -0.9114368383745286,
+ "log_multiplier_florida": -2.362103732193844,
+ "spread_other": 1.0549196331595352,
+ "spread_florida": 1.1604259961230905,
+ "money_2026": 1.9416021120436242,
+ "left_out_error": {
+  "national cost method": 0.7780448659443558,
+  "track method": 1.1207510552160949,
+  "track method with drift": 1.0549196331595352
+ }
+}

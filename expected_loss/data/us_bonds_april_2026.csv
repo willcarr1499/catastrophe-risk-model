@@ -1,0 +1,266 @@
+bond,hazard_group,rate_above_base_pct,maturity,principal_held_thousands,value_thousands
+Acorn Re 2023-1 A,earthquake,4.35,11/06/2026,10616,10725
+Acorn Re 2024-1 A,earthquake,3.10,11/05/2027,12029,12195
+Herbie Re 2022-1 A,earthquake,13.50,01/08/2027,2306,2385
+Herbie Re 2026-1 A,earthquake,4.25,01/07/2030,2523,2524
+Logistics Re 2024-1 A,earthquake,6.00,12/21/2027,1750,1783
+Sutter Re 2023-1 B,earthquake,6.75,06/19/2026,23703,23755
+Sutter Re 2023-1 E,earthquake,9.75,06/19/2026,28683,28740
+Torrey Pines Re 2023-1 A,earthquake,5.31,06/05/2026,8393,8406
+Torrey Pines Re 2024-1 A,earthquake,6.04,06/07/2027,22534,23271
+Torrey Pines Re 2024-1 B,earthquake,7.11,06/07/2027,15291,15763
+Torrey Pines Re 2024-1 C,earthquake,9.38,06/05/2026,12638,12690
+Torrey Pines Re 2025-1 A,earthquake,3.75,06/07/2028,12288,12525
+Torrey Pines Re 2025-1 B,earthquake,4.50,06/07/2028,18692,18999
+Torrey Pines Re 2025-1 C,earthquake,6.50,06/07/2028,17715,18183
+Torrey Pines Re 2026-1 A,earthquake,3.00,06/07/2029,12566,12566
+Torrey Pines Re 2026-1 B,earthquake,3.75,06/07/2029,7854,7854
+Torrey Pines Re 2026-1 C,earthquake,6.00,06/07/2029,6283,6283
+Ursa Re 2023-2 E,earthquake,9.25,12/07/2026,21145,21618
+Ursa Re 2023-3 AA,earthquake,5.50,12/07/2026,21549,21851
+Ursa Re 2023-3 D,earthquake,8.75,12/07/2026,32573,33327
+Ursa Re 2025-1 F,earthquake,7.50,02/22/2028,32693,33161
+Ursa Re II 2025-1 G,earthquake,9.00,06/07/2028,42161,43116
+Ursa Re II 2025-2 E,earthquake,5.00,12/07/2029,10176,10133
+Ursa Re II 2025-2 FG,earthquake,7.75,06/07/2028,23320,23467
+Veraison Re 2024-1 A,earthquake,4.74,03/08/2027,14142,14347
+Veraison Re 2025-1 A,earthquake,3.50,03/08/2028,26769,26906
+Veraison Re 2025-1 B,earthquake,5.00,03/08/2028,11170,11268
+Veraison Re 2026-1 A,earthquake,2.90,03/08/2029,2918,2925
+Veraison Re 2026-1 B,earthquake,4.15,03/08/2029,8026,8022
+Wrigley Re 2023-1 B,earthquake,6.70,08/07/2026,13968,14083
+1886 Re 2025-1 A,wind,4.50,07/09/2029,5760,5939
+3264 Re 2024-1 A,wind,7.00,07/08/2027,1750,1809
+3264 Re 2024-1 B,wind,18.00,07/08/2027,3133,3250
+Alamo Re 2023-1 A,wind,9.08,06/07/2026,66269,66564
+Alamo Re 2024-1 A,wind,6.54,06/07/2027,53492,54123
+Alamo Re 2024-1 B,wind,8.43,06/07/2027,62462,63668
+Alamo Re 2024-1 C,wind,11.88,06/07/2026,45061,45264
+Armor Re II 2024-1 A,wind,10.20,05/07/2027,15590,16343
+Armor Re II 2024-2 A,wind,8.50,01/07/2028,13731,14449
+Astro Re 2021-1 A,wind,0.50,07/08/2029,3183,2467
+Bayou Re 2023-1 A,wind,12.39,05/26/2026,9942,9997
+Bayou Re 2023-1 B,wind,19.04,05/26/2026,8335,8423
+Bayou Re 2024-1 A,wind,8.33,04/30/2027,15037,15599
+Bayou Re 2024-1 B,wind,18.50,04/30/2027,4958,5298
+Bayou Re 2025-1 A,wind,7.00,05/08/2028,13371,13489
+Bayou Re 2026-1 A,wind,6.50,05/08/2029,8243,8243
+Blue Ridge Re 2023-1 A,wind,5.25,01/08/2027,17448,17611
+Blue Ridge Re 2023-1 B,wind,7.99,01/08/2027,21241,21457
+Blue Ridge Re 2025-1 A,wind,3.50,01/08/2029,8115,8156
+Blue Ridge Re 2025-1 B,wind,6.00,01/08/2029,8115,8007
+Blue Ridge Re 2025-1 C,wind,8.00,01/08/2029,4157,4065
+Blue Ridge Re 2025-1 D,wind,11.00,01/08/2029,9501,9349
+Bluebonnet Re 2025-1 A,wind,5.75,06/07/2028,2743,2801
+Bluebonnet Re 2025-1 B,wind,8.50,06/07/2028,9335,9633
+Bluebonnet Re 2025-1 C,wind,11.75,06/07/2028,7547,7878
+Cape Lookout Re 2024-1 A,wind,8.70,04/05/2027,47978,48242
+Cape Lookout Re 2025-1 A,wind,6.90,03/13/2028,57384,59470
+Cape Lookout Re 2026-1 A,wind,5.25,03/21/2029,22503,22383
+Cape Lookout Re 2026-1 B,wind,6.00,03/21/2029,29743,29566
+Charles River Re 2024-1 A,wind,7.63,05/10/2027,11310,11545
+Chartwell Re 2025-1 A,wind,6.00,06/07/2028,9507,9770
+Chartwell Re 2025-1 B,wind,7.00,06/07/2028,1500,1537
+Citrus Re 2023-1 A,wind,6.59,06/07/2026,8321,8346
+Citrus Re 2023-1 B,wind,8.71,06/07/2026,6655,6684
+Citrus Re 2024-1 A,wind,9.19,06/07/2027,3105,3190
+Citrus Re 2024-1 B,wind,10.44,06/07/2027,5980,6188
+Citrus Re 2025-1 A,wind,7.75,06/07/2028,6735,6824
+Citrus Re 2025-1 B,wind,4.50,06/07/2028,5715,5868
+Citrus Re 2026-1 A,wind,5.25,06/07/2029,6267,6245
+Citrus Re 2026-1 B,wind,6.25,06/07/2029,7051,7029
+Commonwealth Re 2023-1 A,wind,3.86,07/08/2026,8289,8305
+Everglades Re II 2024-1 A,wind,10.50,05/13/2027,35048,35111
+Everglades Re II 2024-1 B,wind,11.50,05/13/2027,36978,37058
+Everglades Re II 2024-1 C,wind,12.75,05/13/2027,24434,24467
+Everglades Re II 2025-1 A,wind,8.75,05/19/2028,28540,29650
+Everglades Re II 2025-1 B,wind,9.75,05/19/2028,26161,27239
+Everglades Re II 2025-1 C,wind,11.25,05/19/2028,31711,33244
+Everglades Re II 2025-1 D,wind,13.00,05/19/2028,19026,19820
+First Coast Re IV 2025-1 B,wind,7.50,03/10/2028,2165,2189
+Fish Pond Re 2024-1 A,wind,4.02,01/08/2027,8722,8804
+Gateway Re 2023-3 A,wind,10.88,07/08/2026,5404,5487
+Gateway Re 2024-1 AA,wind,5.90,07/08/2027,9464,9605
+Gateway Re 2025-1 A,wind,10.50,07/07/2028,3457,3593
+Gateway Re 2025-1 AAA,wind,4.25,07/07/2028,5693,5696
+Gateway Re 2025-1 C2,wind,9.50,07/07/2027,20740,21166
+Gateway Re 2025-2 A,wind,7.00,07/07/2028,8118,8379
+Gateway Re 2026-1 AAA-1,wind,2.00,07/06/2029,11360,11311
+Gateway Re 2026-1 AAAA,wind,2.00,07/06/2029,12143,12098
+Genesee Street Re 2025-1 A,wind,3.25,04/07/2028,10306,10313
+Handshake Re 2025-1 A,wind,4.50,01/08/2030,3929,3885
+Hestia Re 2022-1 A,wind,0.10,04/22/2029,446,234
+Hestia Re 2025-1 A,wind,6.75,03/13/2028,15901,16070
+Hestia Re 2025-1 B,wind,8.25,03/13/2028,7339,7387
+Hestia Re 2026-1 A,wind,7.00,04/16/2029,1875,1872
+Hestia Re 2026-1 B,wind,9.25,04/16/2029,5870,5855
+Hestia Re 2026-1 C,wind,0.00,04/16/2027,4109,3036
+Hestia Re 2026-1 D,wind,5.75,04/16/2029,7826,7817
+Integrity Re 2022-1 A,wind,0.50,06/06/2030,2931,1265
+Integrity Re 2024-1 A,wind,10.55,06/06/2026,5694,5738
+Integrity Re 2024-1 B,wind,13.32,06/06/2026,3254,3289
+Integrity Re 2024-1 C,wind,17.23,06/06/2026,5694,5773
+Integrity Re 2024-1 D,wind,22.80,06/06/2026,8594,8723
+Integrity Re III 2025-1 A-1,wind,8.00,06/06/2027,1948,1969
+Integrity Re III 2025-1 A-2,wind,8.00,06/06/2028,4772,4845
+Integrity Re III 2025-1 B-1,wind,9.75,06/06/2027,1500,1523
+Integrity Re III 2025-1 B-2,wind,9.75,06/06/2028,3458,3536
+Integrity Re III 2025-1 C,wind,12.25,06/06/2028,10577,10877
+Integrity Re III 2025-1 D,wind,25.50,06/06/2027,6509,7149
+Integrity Re III 2026-1 D,wind,2.50,06/07/2027,3349,3281
+Longleaf Pine Re 2024-1 A,wind,17.93,05/25/2027,14003,14621
+Lower Ferry Re 2023-1 A,wind,4.65,07/08/2026,7458,7479
+Lower Ferry Re 2023-1 B,wind,5.50,07/08/2026,11219,11235
+Mayflower Re 2023-1 A,wind,5.05,07/08/2026,11402,11397
+Mayflower Re 2023-1 B,wind,6.51,07/08/2026,20779,20839
+Mayflower Re 2024-1 A,wind,4.93,07/08/2027,8145,8269
+Mayflower Re 2025-1 A,wind,3.50,07/07/2028,15900,16178
+Meritage Re 2026-1 A,wind,5.50,03/08/2029,17875,17627
+Merna Re II 2025-1 A,wind,7.75,07/07/2028,7348,7478
+Merna Re II 2025-2 A,wind,8.75,07/07/2028,12711,13332
+Metrocat Re 2023-1 A,wind,5.75,05/08/2026,2429,2430
+Nature Coast Re 2023-1 A,wind,10.00,12/07/2026,11407,11389
+Nature Coast Re 2023-1 B,wind,13.50,12/07/2026,7291,7357
+Nature Coast Re 2024-1 A,wind,15.29,06/07/2028,5845,6394
+Nature Coast Re 2025-1 A,wind,11.55,01/16/2029,15042,15277
+Nature Coast Re 2025-2 A,wind,9.75,04/10/2029,5273,5433
+Nature Coast Re 2026-1 A,wind,8.00,02/26/2030,23550,23386
+Palm Re 2024-1 A,wind,9.70,06/07/2027,10494,10912
+Palm Re 2025-1 A,wind,7.75,06/07/2028,11359,11654
+Palm Re 2026-1 A,wind,5.00,06/07/2029,14097,14083
+Pelican IV Re 2021-1 B,wind,0.50,05/07/2027,2137,831
+Purple Re 2023-2 A,wind,10.58,06/05/2026,7888,7943
+Purple Re 2024-1 A,wind,9.13,06/07/2027,26698,27519
+Purple Re 2025-1 A,wind,7.25,06/07/2028,8721,9031
+Purple Re 2025-1 B,wind,7.75,06/07/2028,9514,9798
+Purple Re 2026-1 A,wind,2.50,06/07/2029,39285,39218
+Recoletos Re DAC 2024-1 A,wind,5.00,01/07/2028,9943,9936
+Sabine Re 2024-1 A,wind,8.52,04/07/2027,7286,7460
+Sabine Re 2026-1 A,wind,5.50,04/08/2030,3338,3329
+Solis Re 2025-1 A,wind,3.50,07/07/2028,6763,6845
+Torrey Pines Re 2026-1 D,wind,2.75,06/07/2029,3139,3139
+Windrose Re 2026-1 A,wind,5.25,02/13/2029,9592,9503
+Windrose Re 2026-1 B,wind,8.00,02/13/2029,1250,1256
+Windrose Re 2026-1 C,wind,12.25,02/13/2029,2084,2082
+Winston Re 2024-1 A,wind,10.21,02/26/2027,9339,9656
+Winston Re 2024-1 B,wind,11.69,02/26/2027,4051,4188
+Winston Re 2025-1 A,wind,6.50,02/21/2028,11076,11218
+Winston Re 2026-1 A,wind,4.75,05/04/2029,10982,10982
+Winston Re 2026-1 B,wind,5.25,05/04/2029,10198,10198
+Winston Re 2026-1 C,wind,6.00,05/04/2029,3344,3344
+Aquila Re I 2023-1 A-1,multiple,5.34,06/08/2026,3485,3494
+Aquila Re I 2023-1 B-1,multiple,7.26,06/08/2026,12824,12879
+Aquila Re I 2023-1 C-1,multiple,8.83,06/08/2026,14903,14995
+Aquila Re I 2024-1 A-1,multiple,5.39,06/07/2027,5778,5899
+Aquila Re I 2024-1 B-1,multiple,8.35,06/07/2027,6972,7221
+Armor Re II 2026-1 A,multiple,5.00,06/07/2029,6276,6276
+Armor Re II 2026-1 B,multiple,14.75,06/07/2029,6865,6865
+Baldwin Re 2023-1 A,multiple,5.05,07/07/2027,3631,3708
+Baldwin Re 2025-1 A,multiple,3.75,07/09/2029,13925,14113
+Bluebonnet Re 2025-2 A,multiple,12.00,06/07/2027,15492,15860
+Bonanza Re 2024-1 B,multiple,3.75,12/19/2027,2859,2857
+Bonanza Re 2024-1 C,multiple,5.50,12/19/2027,10729,10776
+Bonanza Re 2025-1 A,multiple,0.00,01/08/2027,2947,2560
+Bridge Street Re 2025-1 A,multiple,4.00,01/07/2028,13052,13091
+Commonwealth Re 2025-1 A,multiple,3.75,07/10/2028,18566,18897
+Easton Re 2024-1 A,multiple,7.50,01/08/2027,250,252
+Finca Re 2025-1 A,multiple,5.25,06/07/2028,7598,7705
+Foundation Re 2023-1 A,multiple,6.25,01/08/2027,9848,10000
+Foundation Re 2026-1 A,multiple,3.50,01/07/2030,21021,21064
+Four Lakes Re 2023-1 A,multiple,5.80,01/07/2027,3003,3019
+Four Lakes Re 2024-1 A,multiple,5.50,01/07/2028,15563,15836
+Four Lakes Re 2024-1 B,multiple,8.25,01/07/2028,4756,4771
+Four Lakes Re 2025-1 A,multiple,3.25,01/08/2029,1473,1470
+Four Lakes Re 2025-1 B,multiple,6.00,01/08/2029,2104,2080
+Fuchsia 2 2024-1 A,multiple,5.14,04/06/2028,17684,18034
+Fuchsia 2023-1 A,multiple,10.29,04/06/2027,7799,8035
+Galileo Re 2023-1 A,multiple,7.00,01/07/2028,11633,11985
+Gateway Re 2026-1 A,multiple,2.00,07/06/2029,22914,22739
+Gateway Re 2026-1 AA,multiple,2.00,07/06/2029,4505,4479
+Gateway Re 2026-1 AAA-2,multiple,2.00,07/06/2029,7638,7598
+Gateway Re 2026-2 A,multiple,2.00,07/06/2029,1500,1493
+Gateway Re 2026-2 B,multiple,2.00,07/06/2029,12574,12484
+Herbie Re 2024-2 A,multiple,7.25,01/08/2029,6413,6408
+Herbie Re 2024-2 B,multiple,10.75,01/08/2029,6413,6551
+Herbie Re 2024-2 C,multiple,23.00,01/08/2027,5586,5506
+High Point Re 2023-1 A,multiple,5.64,01/06/2027,22886,23078
+Locke Tavern Re 2026-1 A,multiple,3.25,04/09/2029,4695,4679
+Locke Tavern Re 2026-1 B,multiple,4.25,04/09/2029,6652,6626
+Long Point Re IV 2022-1 A,multiple,4.25,06/01/2026,65842,65816
+Matterhorn Re 2026-1 B,multiple,11.75,02/16/2029,2086,2050
+Merna Re II 2023-1 A,multiple,8.38,07/07/2026,10084,10151
+Merna Re II 2023-2 A,multiple,10.47,07/07/2026,10600,10751
+Merna Re II 2024-1 A,multiple,7.47,07/07/2027,23674,24349
+Merna Re II 2024-2 A,multiple,8.75,07/07/2027,20332,20859
+Merna Re II 2024-3 A,multiple,8.49,07/07/2027,34846,35757
+Merna Re II 2025-3 A,multiple,7.00,07/07/2028,26216,27152
+Merna Re II 2025-4 A,multiple,7.75,07/07/2028,27010,27450
+Mona Lisa Re 2024-1 A,multiple,9.75,06/25/2027,8658,9055
+Mona Lisa Re 2025-1 A,multiple,8.00,01/08/2029,8733,8818
+Mona Lisa Re 2025-1 B,multiple,10.50,01/07/2028,9129,9149
+Montoya Re 2025-2 A,multiple,5.25,04/09/2030,6150,6153
+Mountain Re 2023-1 A,multiple,6.74,06/05/2026,7804,7835
+Mystic Re IV 2025-1 A,multiple,4.90,01/10/2028,6206,6217
+Mystic Re IV 2025-1 B,multiple,9.66,01/10/2028,7275,7326
+Mystic Re IV 2025-1 C,multiple,14.13,01/10/2028,9538,9093
+Mystic Re IV 2026-1 A,multiple,3.25,01/08/2029,3967,3940
+Mystic Re IV 2026-1 B,multiple,6.90,01/08/2029,6744,6667
+One Shield Re 2026-1 A,multiple,8.00,04/27/2029,14097,14088
+Puerto Rico Parametric Re 2024-1 A,multiple,9.00,06/07/2027,3132,3269
+Residential Re 2019-I Class 12,multiple,0.10,06/06/2026,82.5,37.5
+Residential Re 2021-I Class 11,multiple,0.10,06/06/2028,8094,202.8
+Residential Re 2021-I Class 12,multiple,5.51,06/06/2028,9241,6353
+Residential Re 2022-I Class 11,multiple,12.52,06/06/2026,3094,123.9
+Residential Re 2022-I Class 12,multiple,7.68,06/06/2026,4421,3084
+Residential Re 2022-I Class 13,multiple,5.59,06/06/2026,11154,10317
+Residential Re 2022-I Class 14,multiple,4.00,06/06/2026,12142,12149
+Residential Re 2023-I Class 13,multiple,11.04,06/06/2027,13105,9010
+Residential Re 2023-I Class 14,multiple,6.76,06/06/2027,23567,23760
+Residential Re 2023-II Class 3,multiple,8.70,12/06/2027,7078,7263
+Residential Re 2023-II Class 5,multiple,5.97,12/06/2027,15862,16423
+Residential Re 2024-I Class 14,multiple,5.98,06/06/2028,5160,5110
+Residential Re 2024-II Class 2,multiple,13.42,12/06/2028,4876,5072
+Residential Re 2024-II Class 3,multiple,6.94,12/06/2028,12293,12434
+Residential Re 2024-II Class 4,multiple,5.38,12/06/2028,9952,10143
+Residential Re 2025-I Class 13,multiple,13.00,06/06/2029,3565,3573
+Residential Re 2025-I Class 14,multiple,7.75,06/06/2029,9705,9958
+Residential Re 2025-I Class 15,multiple,5.75,06/06/2029,13468,13817
+Residential Re 2025-II Class 2,multiple,10.25,12/06/2029,5292,5224
+Residential Re 2025-II Class 5,multiple,3.25,12/06/2029,5292,5231
+Riverfront Re 2025 A,multiple,5.50,01/08/2029,9116,9558
+Riverfront Re 2025 B,multiple,7.75,01/08/2029,1250,1274
+Sanders Re II 2021-2 B,multiple,0.50,04/07/2028,1500,881.3
+Sanders Re II 2024-3 A,multiple,3.99,04/07/2029,19466,19726
+Sanders Re II 2024-3 B,multiple,5.36,04/07/2029,19864,20086
+Sanders Re II 2025-1 A,multiple,4.00,04/07/2028,14908,15197
+Sanders Re II 2025-1 A-2,multiple,4.25,04/08/2030,13070,13645
+Sanders Re II 2025-1 B-1,multiple,4.50,04/07/2028,8577,8740
+Sanders Re II 2025-1 B-2,multiple,4.75,04/08/2030,29738,31121
+Sanders Re II 2025-2 A-1,multiple,7.00,06/07/2028,4174,4315
+Sanders Re III 2022-3 A,multiple,5.99,04/07/2027,4607,4716
+Sanders Re III 2023-1 A,multiple,5.47,04/07/2027,3162,3213
+Sanders Re III 2023-1 B,multiple,15.84,04/07/2027,3954,3922
+Sanders Re III 2023-2 A,multiple,7.72,06/05/2026,21069,21161
+Sanders Re III 2024-1 A,multiple,5.56,04/07/2028,16206,16743
+Sanders Re III 2026-1B B-1,multiple,5.00,04/08/2030,37379,37340
+Sanders Re III 2026-1B B-2,multiple,5.00,04/07/2031,38363,38190
+Sanders Re IV 2026-1A A-1,multiple,3.50,04/08/2030,29117,28995
+Sanders Re IV 2026-1A A-2,multiple,3.50,04/07/2031,29707,29588
+Skyline Re II 2025-1 A,multiple,3.50,01/07/2030,5303,5277
+Solomon Re 2023-1 A,multiple,5.52,06/08/2026,4719,4729
+Stabilitas Re 2023-1 A,multiple,8.48,06/05/2026,8399,8428
+Titania Re 2024-1 A,multiple,6.25,11/26/2027,7603,7656
+Titania Re 2024-1 B,multiple,9.50,11/26/2027,7192,7108
+Titania Re 2026-1 A,multiple,7.50,04/30/2029,7834,7830
+Titania Re 2026-1 B,multiple,15.00,04/30/2029,7051,7045
+Topanga Re 2025-1 A,multiple,4.75,01/07/2030,33844,33675
+Topanga Re 2025-1 B,multiple,5.75,01/07/2030,3363,3342
+Yosemite Re 2025-1 A,multiple,7.25,06/07/2028,12624,13165
+Golden Bear Re 2026-1 A,fire,9.75,01/08/2029,53942,54794
+Golden Bear Re 2026-2 A,fire,9.50,03/07/2029,29079,29131
+Greengrove Re 2025-1 A,fire,7.75,04/07/2028,5887,6039
+Luca Re 2025-1 A,fire,7.25,07/22/2028,2319,2363
+FloodSmart Re 2022-1 B,flood,0.50,02/26/2029,1661,1188
+FloodSmart Re 2023-1 B,flood,22.40,03/11/2030,2122,265
+FloodSmart Re 2024-1 A,flood,14.36,03/12/2027,43370,45179
+FloodSmart Re 2024-1 B,flood,17.63,03/12/2027,10727,10692

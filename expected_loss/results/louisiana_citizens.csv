@@ -1,0 +1,4 @@
+bond,start,size,storm,storm_low,storm_high,market_spread,expected_loss_pct,low,high
+Bayou Re 2024-1 A,1330,670,1.1,0.74,2.1,4.59,1.73,1.18,2.54
+Bayou Re 2024-1 B,500,300,4.31,2.51,8.72,11.64,5.35,3.65,7.84
+Bayou Re 2025-1 A,1050,280,1.8,1.16,3.44,6.56,2.67,1.82,3.92

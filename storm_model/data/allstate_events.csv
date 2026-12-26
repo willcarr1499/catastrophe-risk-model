@@ -1,0 +1,12 @@
+event,kind,year,allstate_gross,national_cost,source,note
+Katrina,hurricane,2005,3600,125029.5,https://www.sec.gov/Archives/edgar/data/0000899051/000104746909001878/a2189233z10-k.htm,
+Gustav,hurricane,2008,459,5997,https://www.insurancejournal.com/news/national/2008/10/23/94933.htm,first estimate; may be after reinsurance
+Ike,hurricane,2008,1190,29998.8,https://www.insurancejournal.com/news/national/2008/10/23/94933.htm,$944 million plus $246 million recovered; first estimate
+Sandy,hurricane,2012,1280,65039.6,https://insurancejournal.com/news/national/2012/11/28/272021.htm,all October 2012 losses so slightly high
+Harvey,hurricane,2017,576,125000,https://www.prnewswire.com/news-releases/allstate-announces-august-2017-catastrophe-loss-estimate-300523578.html,much of the national cost was uninsured flooding
+Ida,hurricane,2021,1400,73572,https://www.sec.gov/Archives/edgar/data/899051/000089905121000084/exhibit99newsrelease91621.htm,
+Ian,hurricane,2022,671,111800,https://www.reinsurancene.ws/allstate-to-recover-45-of-671m-hurricane-ian-loss-from-reinsurers/,Florida
+Helene,hurricane,2024,630,78721,https://www.sec.gov/Archives/edgar/data/899051/000089905124000075/exhibit991newsrelease101724.htm,source does not say if before reinsurance
+2017 fires,wildfire,2017,452,18005,https://www.reinsurancene.ws/allstate-sees-pre-tax-california-wildfire-losses-452-million/,national cost covers the whole season
+2018 fires,wildfire,2018,1200,24000,https://news.ambest.com/newscontent.aspx?AltSrc=23&RefNum=213876,"over $1.2 billion before reinsurance, so a floor; $670 million after; national cost covers the whole season"
+2025 Los Angeles fires,wildfire,2025,2470,61200,https://www.sec.gov/Archives/edgar/data/899051/000089905125000012/exhibit99newsrelease22025.htm,$1.07 billion net plus $1.4 billion recovered; cost from Climate Central
